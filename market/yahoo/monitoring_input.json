@@ -1,9 +1,9 @@
 {
   "schema_id": "market-yahoo-monitoring-v1",
-  "source_run_id": "20261202T220521Z-gh46981273112-1",
-  "reference_time": "2026-12-02T22:05:21Z",
-  "window_start": "2026-12-02T20:35:21Z",
-  "window_end": "2026-12-02T22:05:21Z",
+  "source_run_id": "20261202T230536Z-gh46991305785-1",
+  "reference_time": "2026-12-02T23:05:36Z",
+  "window_start": "2026-12-02T21:35:36Z",
+  "window_end": "2026-12-02T23:05:36Z",
   "window_basis": "source as_of (not capture time)",
   "rule": "path_available=false means no measurable path; do NOT read it as 0% change",
   "instruments": {
@@ -59,18 +59,9 @@
         "currency": "USD"
       },
       "path": {
-        "path_available": true,
-        "reason": null,
-        "n_quotes_in_window": 2,
-        "start_value": 7401.26,
-        "start_as_of": "2026-12-02T21:05:31Z",
-        "start_is_pre_window_baseline": false,
-        "end_value": 7401.26,
-        "end_as_of": "2026-12-02T21:29:45Z",
-        "span_minutes": 24.2,
-        "change_pct": 0.0,
-        "sampled_high": 7401.26,
-        "sampled_low": 7401.26
+        "path_available": false,
+        "reason": "no_new_recent_path_quotes",
+        "n_quotes_in_window": 0
       }
     },
     "^NDX": {
@@ -81,7 +72,7 @@
       "series_id": "YAHOO:chart:^NDX:index:index_points:regularMarketPrice",
       "snapshot": {
         "value": 27367.555,
-        "as_of": "2026-12-02T22:05:11Z",
+        "as_of": "2026-12-02T22:15:59Z",
         "day_change_pct": -0.567557,
         "previous_close": 27523.768,
         "currency": "USD"
@@ -91,11 +82,11 @@
         "reason": null,
         "n_quotes_in_window": 2,
         "start_value": 27367.555,
-        "start_as_of": "2026-12-02T21:05:22Z",
+        "start_as_of": "2026-12-02T22:05:11Z",
         "start_is_pre_window_baseline": false,
         "end_value": 27367.555,
-        "end_as_of": "2026-12-02T22:05:11Z",
-        "span_minutes": 59.8,
+        "end_as_of": "2026-12-02T22:15:59Z",
+        "span_minutes": 10.8,
         "change_pct": 0.0,
         "sampled_high": 27367.555,
         "sampled_low": 27367.555
@@ -109,7 +100,7 @@
       "series_id": "YAHOO:chart:^SOX:index:index_points:regularMarketPrice",
       "snapshot": {
         "value": 9626.798,
-        "as_of": "2026-12-02T22:05:21Z",
+        "as_of": "2026-12-02T22:15:59Z",
         "day_change_pct": -2.594184,
         "previous_close": 9883.186,
         "currency": "USD"
@@ -119,11 +110,11 @@
         "reason": null,
         "n_quotes_in_window": 2,
         "start_value": 9626.798,
-        "start_as_of": "2026-12-02T21:05:33Z",
+        "start_as_of": "2026-12-02T22:05:21Z",
         "start_is_pre_window_baseline": false,
         "end_value": 9626.798,
-        "end_as_of": "2026-12-02T22:05:21Z",
-        "span_minutes": 59.8,
+        "end_as_of": "2026-12-02T22:15:59Z",
+        "span_minutes": 10.6,
         "change_pct": 0.0,
         "sampled_high": 9626.798,
         "sampled_low": 9626.798
@@ -143,18 +134,9 @@
         "currency": "USD"
       },
       "path": {
-        "path_available": true,
-        "reason": null,
-        "n_quotes_in_window": 2,
-        "start_value": 2786.499,
-        "start_as_of": "2026-12-02T20:50:30Z",
-        "start_is_pre_window_baseline": false,
-        "end_value": 2781.239,
-        "end_as_of": "2026-12-02T21:30:12Z",
-        "span_minutes": 39.7,
-        "change_pct": -0.1888,
-        "sampled_high": 2786.499,
-        "sampled_low": 2781.239
+        "path_available": false,
+        "reason": "no_new_recent_path_quotes",
+        "n_quotes_in_window": 0
       }
     },
     "^IXIC": {
@@ -165,17 +147,24 @@
       "series_id": "YAHOO:chart:^IXIC:index:index_points:regularMarketPrice",
       "snapshot": {
         "value": 24689.012,
-        "as_of": "2026-12-02T22:05:22Z",
+        "as_of": "2026-12-02T22:15:59Z",
         "day_change_pct": -0.447721,
         "previous_close": 24800.047,
         "currency": "USD"
       },
       "path": {
-        "path_available": false,
-        "reason": "single_quote_only",
-        "n_quotes_in_window": 1,
-        "last_as_of": "2026-12-02T21:05:34Z",
-        "last_value": 24689.012
+        "path_available": true,
+        "reason": null,
+        "n_quotes_in_window": 2,
+        "start_value": 24689.012,
+        "start_as_of": "2026-12-02T22:05:22Z",
+        "start_is_pre_window_baseline": false,
+        "end_value": 24689.012,
+        "end_as_of": "2026-12-02T22:15:59Z",
+        "span_minutes": 10.6,
+        "change_pct": 0.0,
+        "sampled_high": 24689.012,
+        "sampled_low": 24689.012
       }
     },
     "^N225": {
@@ -394,25 +383,18 @@
       "unit": "KRW_per_USD",
       "series_id": "YAHOO:chart:KRW=X:fx:KRW_per_USD:regularMarketPrice",
       "snapshot": {
-        "value": 1326.36,
-        "as_of": "2026-12-02T22:00:40Z",
-        "day_change_pct": -0.152065,
+        "value": 1326.4,
+        "as_of": "2026-12-02T23:05:48Z",
+        "day_change_pct": -0.149054,
         "previous_close": 1328.38,
         "currency": "KRW"
       },
       "path": {
-        "path_available": true,
-        "reason": null,
-        "n_quotes_in_window": 2,
-        "start_value": 1325.42,
-        "start_as_of": "2026-12-02T21:05:44Z",
-        "start_is_pre_window_baseline": false,
-        "end_value": 1326.36,
-        "end_as_of": "2026-12-02T22:00:40Z",
-        "span_minutes": 54.9,
-        "change_pct": 0.0709,
-        "sampled_high": 1326.36,
-        "sampled_low": 1325.42
+        "path_available": false,
+        "reason": "single_quote_only",
+        "n_quotes_in_window": 1,
+        "last_as_of": "2026-12-02T22:00:40Z",
+        "last_value": 1326.36
       }
     },
     "JPY=X": {
@@ -422,9 +404,9 @@
       "unit": "JPY_per_USD",
       "series_id": "YAHOO:chart:JPY=X:fx:JPY_per_USD:regularMarketPrice",
       "snapshot": {
-        "value": 160.793,
-        "as_of": "2026-12-02T22:05:34Z",
-        "day_change_pct": 0.010574,
+        "value": 160.77,
+        "as_of": "2026-12-02T23:05:51Z",
+        "day_change_pct": -0.003732,
         "previous_close": 160.776,
         "currency": "JPY"
       },
@@ -432,8 +414,8 @@
         "path_available": false,
         "reason": "single_quote_only",
         "n_quotes_in_window": 1,
-        "last_as_of": "2026-12-02T21:05:45Z",
-        "last_value": 160.832
+        "last_as_of": "2026-12-02T22:05:34Z",
+        "last_value": 160.793
       }
     },
     "CNY=X": {
@@ -443,18 +425,25 @@
       "unit": "CNY_per_USD",
       "series_id": "YAHOO:chart:CNY=X:fx:CNY_per_USD:regularMarketPrice",
       "snapshot": {
-        "value": 6.6605,
-        "as_of": "2026-12-02T22:01:16Z",
-        "day_change_pct": 0.115741,
+        "value": 6.6505,
+        "as_of": "2026-12-02T22:44:21Z",
+        "day_change_pct": -0.034572,
         "previous_close": 6.6528,
         "currency": "CNY"
       },
       "path": {
-        "path_available": false,
-        "reason": "single_quote_only",
-        "n_quotes_in_window": 1,
-        "last_as_of": "2026-12-02T22:01:16Z",
-        "last_value": 6.6605
+        "path_available": true,
+        "reason": null,
+        "n_quotes_in_window": 2,
+        "start_value": 6.6605,
+        "start_as_of": "2026-12-02T22:01:16Z",
+        "start_is_pre_window_baseline": false,
+        "end_value": 6.6505,
+        "end_as_of": "2026-12-02T22:44:21Z",
+        "span_minutes": 43.1,
+        "change_pct": -0.1501,
+        "sampled_high": 6.6605,
+        "sampled_low": 6.6505
       }
     },
     "EURUSD=X": {
@@ -464,18 +453,25 @@
       "unit": "USD_per_EUR",
       "series_id": "YAHOO:chart:EURUSD=X:fx:USD_per_EUR:regularMarketPrice",
       "snapshot": {
-        "value": 1.0842,
-        "as_of": "2026-12-02T22:05:29Z",
-        "day_change_pct": -0.165746,
+        "value": 1.084,
+        "as_of": "2026-12-02T23:05:30Z",
+        "day_change_pct": -0.184162,
         "previous_close": 1.086,
         "currency": "USD"
       },
       "path": {
-        "path_available": false,
-        "reason": "single_quote_only",
-        "n_quotes_in_window": 1,
-        "last_as_of": "2026-12-02T21:05:33Z",
-        "last_value": 1.084
+        "path_available": true,
+        "reason": null,
+        "n_quotes_in_window": 2,
+        "start_value": 1.0842,
+        "start_as_of": "2026-12-02T22:05:29Z",
+        "start_is_pre_window_baseline": false,
+        "end_value": 1.084,
+        "end_as_of": "2026-12-02T23:05:30Z",
+        "span_minutes": 60.0,
+        "change_pct": -0.0184,
+        "sampled_high": 1.0842,
+        "sampled_low": 1.084
       }
     },
     "JPYKRW=X": {
@@ -485,9 +481,9 @@
       "unit": "KRW_per_JPY",
       "series_id": "YAHOO:chart:JPYKRW=X:fx:KRW_per_JPY:regularMarketPrice",
       "snapshot": {
-        "value": 8.224,
-        "as_of": "2026-12-02T22:01:29Z",
-        "day_change_pct": -0.182061,
+        "value": 8.228,
+        "as_of": "2026-12-02T23:01:30Z",
+        "day_change_pct": -0.133511,
         "previous_close": 8.239,
         "currency": "KRW"
       },
@@ -495,15 +491,15 @@
         "path_available": true,
         "reason": null,
         "n_quotes_in_window": 2,
-        "start_value": 8.223,
-        "start_as_of": "2026-12-02T21:01:33Z",
+        "start_value": 8.224,
+        "start_as_of": "2026-12-02T22:01:29Z",
         "start_is_pre_window_baseline": false,
-        "end_value": 8.224,
-        "end_as_of": "2026-12-02T22:01:29Z",
-        "span_minutes": 59.9,
-        "change_pct": 0.0122,
-        "sampled_high": 8.224,
-        "sampled_low": 8.223
+        "end_value": 8.228,
+        "end_as_of": "2026-12-02T23:01:30Z",
+        "span_minutes": 60.0,
+        "change_pct": 0.0486,
+        "sampled_high": 8.228,
+        "sampled_low": 8.224
       }
     },
     "NQ=F": {
@@ -513,24 +509,24 @@
       "unit": "index_points",
       "series_id": "YAHOO:chart:NQ=F:futures:index_points:regularMarketPrice",
       "snapshot": {
-        "value": 27376.25,
-        "as_of": "2026-12-02T21:55:37Z",
-        "day_change_pct": -0.67844,
-        "previous_close": 27563.25,
+        "value": 27377.0,
+        "as_of": "2026-12-02T21:59:59Z",
+        "day_change_pct": -0.13861,
+        "previous_close": 27415.0,
         "currency": "USD"
       },
       "path": {
         "path_available": true,
         "reason": null,
         "n_quotes_in_window": 2,
-        "start_value": 27440.5,
-        "start_as_of": "2026-12-02T20:55:50Z",
+        "start_value": 27376.25,
+        "start_as_of": "2026-12-02T21:55:37Z",
         "start_is_pre_window_baseline": false,
-        "end_value": 27376.25,
-        "end_as_of": "2026-12-02T21:55:37Z",
-        "span_minutes": 59.8,
-        "change_pct": -0.2341,
-        "sampled_high": 27440.5,
+        "end_value": 27377.0,
+        "end_as_of": "2026-12-02T21:59:59Z",
+        "span_minutes": 4.4,
+        "change_pct": 0.0027,
+        "sampled_high": 27377.0,
         "sampled_low": 27376.25,
         "contract_verified": false,
         "contract_note": "Yahoo continuous futures symbol; contract roll not verified"
@@ -543,25 +539,25 @@
       "unit": "index_points",
       "series_id": "YAHOO:chart:ES=F:futures:index_points:regularMarketPrice",
       "snapshot": {
-        "value": 7406.5,
-        "as_of": "2026-12-02T21:55:39Z",
-        "day_change_pct": -0.118,
-        "previous_close": 7415.25,
+        "value": 7405.0,
+        "as_of": "2026-12-02T21:59:59Z",
+        "day_change_pct": -0.131495,
+        "previous_close": 7414.75,
         "currency": "USD"
       },
       "path": {
         "path_available": true,
         "reason": null,
         "n_quotes_in_window": 2,
-        "start_value": 7417.75,
-        "start_as_of": "2026-12-02T20:55:52Z",
+        "start_value": 7406.5,
+        "start_as_of": "2026-12-02T21:55:39Z",
         "start_is_pre_window_baseline": false,
-        "end_value": 7406.5,
-        "end_as_of": "2026-12-02T21:55:39Z",
-        "span_minutes": 59.8,
-        "change_pct": -0.1517,
-        "sampled_high": 7417.75,
-        "sampled_low": 7406.5,
+        "end_value": 7405.0,
+        "end_as_of": "2026-12-02T21:59:59Z",
+        "span_minutes": 4.3,
+        "change_pct": -0.0203,
+        "sampled_high": 7406.5,
+        "sampled_low": 7405.0,
         "contract_verified": false,
         "contract_note": "Yahoo continuous futures symbol; contract roll not verified"
       }
@@ -573,25 +569,25 @@
       "unit": "USD_per_barrel",
       "series_id": "YAHOO:chart:CL=F:futures:USD_per_barrel:regularMarketPrice",
       "snapshot": {
-        "value": 87.47,
-        "as_of": "2026-12-02T21:55:09Z",
-        "day_change_pct": 1.22671,
-        "previous_close": 86.41,
+        "value": 87.44,
+        "as_of": "2026-12-02T21:59:58Z",
+        "day_change_pct": 0.517301,
+        "previous_close": 86.99,
         "currency": "USD"
       },
       "path": {
         "path_available": true,
         "reason": null,
         "n_quotes_in_window": 2,
-        "start_value": 87.42,
-        "start_as_of": "2026-12-02T20:55:43Z",
+        "start_value": 87.47,
+        "start_as_of": "2026-12-02T21:55:09Z",
         "start_is_pre_window_baseline": false,
-        "end_value": 87.47,
-        "end_as_of": "2026-12-02T21:55:09Z",
-        "span_minutes": 59.4,
-        "change_pct": 0.0572,
+        "end_value": 87.44,
+        "end_as_of": "2026-12-02T21:59:58Z",
+        "span_minutes": 4.8,
+        "change_pct": -0.0343,
         "sampled_high": 87.47,
-        "sampled_low": 87.42,
+        "sampled_low": 87.44,
         "contract_verified": false,
         "contract_note": "Yahoo continuous futures symbol; contract roll not verified"
       }
@@ -603,25 +599,25 @@
       "unit": "USD_per_troy_ounce",
       "series_id": "YAHOO:chart:GC=F:futures:USD_per_troy_ounce:regularMarketPrice",
       "snapshot": {
-        "value": 3686.7,
-        "as_of": "2026-12-02T21:55:36Z",
-        "day_change_pct": 1.626375,
-        "previous_close": 3627.7,
+        "value": 3686.1,
+        "as_of": "2026-12-02T21:59:59Z",
+        "day_change_pct": 0.179372,
+        "previous_close": 3679.5,
         "currency": "USD"
       },
       "path": {
         "path_available": true,
         "reason": null,
         "n_quotes_in_window": 2,
-        "start_value": 3691.0,
-        "start_as_of": "2026-12-02T20:55:44Z",
+        "start_value": 3686.7,
+        "start_as_of": "2026-12-02T21:55:36Z",
         "start_is_pre_window_baseline": false,
-        "end_value": 3686.7,
-        "end_as_of": "2026-12-02T21:55:36Z",
-        "span_minutes": 59.9,
-        "change_pct": -0.1165,
-        "sampled_high": 3691.0,
-        "sampled_low": 3686.7,
+        "end_value": 3686.1,
+        "end_as_of": "2026-12-02T21:59:59Z",
+        "span_minutes": 4.4,
+        "change_pct": -0.0163,
+        "sampled_high": 3686.7,
+        "sampled_low": 3686.1,
         "contract_verified": false,
         "contract_note": "Yahoo continuous futures symbol; contract roll not verified"
       }
@@ -634,23 +630,23 @@
       "series_id": "YAHOO:chart:HG=F:futures:USD_per_pound:regularMarketPrice",
       "snapshot": {
         "value": 5.659,
-        "as_of": "2026-12-02T21:55:32Z",
-        "day_change_pct": 1.288706,
-        "previous_close": 5.587,
+        "as_of": "2026-12-02T21:59:40Z",
+        "day_change_pct": -0.202804,
+        "previous_close": 5.6705,
         "currency": "USD"
       },
       "path": {
         "path_available": true,
         "reason": null,
         "n_quotes_in_window": 2,
-        "start_value": 5.669,
-        "start_as_of": "2026-12-02T20:55:20Z",
+        "start_value": 5.659,
+        "start_as_of": "2026-12-02T21:55:32Z",
         "start_is_pre_window_baseline": false,
         "end_value": 5.659,
-        "end_as_of": "2026-12-02T21:55:32Z",
-        "span_minutes": 60.2,
-        "change_pct": -0.1764,
-        "sampled_high": 5.669,
+        "end_as_of": "2026-12-02T21:59:40Z",
+        "span_minutes": 4.1,
+        "change_pct": 0.0,
+        "sampled_high": 5.659,
         "sampled_low": 5.659,
         "contract_verified": false,
         "contract_note": "Yahoo continuous futures symbol; contract roll not verified"
@@ -663,25 +659,25 @@
       "unit": "USD_per_MMBtu",
       "series_id": "YAHOO:chart:NG=F:futures:USD_per_MMBtu:regularMarketPrice",
       "snapshot": {
-        "value": 3.517,
-        "as_of": "2026-12-02T21:55:36Z",
-        "day_change_pct": 0.918221,
-        "previous_close": 3.485,
+        "value": 3.512,
+        "as_of": "2026-12-02T21:59:57Z",
+        "day_change_pct": -1.126126,
+        "previous_close": 3.552,
         "currency": "USD"
       },
       "path": {
         "path_available": true,
         "reason": null,
         "n_quotes_in_window": 2,
-        "start_value": 3.52,
-        "start_as_of": "2026-12-02T20:55:51Z",
+        "start_value": 3.517,
+        "start_as_of": "2026-12-02T21:55:36Z",
         "start_is_pre_window_baseline": false,
-        "end_value": 3.517,
-        "end_as_of": "2026-12-02T21:55:36Z",
-        "span_minutes": 59.8,
-        "change_pct": -0.0852,
-        "sampled_high": 3.52,
-        "sampled_low": 3.517,
+        "end_value": 3.512,
+        "end_as_of": "2026-12-02T21:59:57Z",
+        "span_minutes": 4.3,
+        "change_pct": -0.1422,
+        "sampled_high": 3.517,
+        "sampled_low": 3.512,
         "contract_verified": false,
         "contract_note": "Yahoo continuous futures symbol; contract roll not verified"
       }
@@ -700,18 +696,9 @@
         "currency": "USD"
       },
       "path": {
-        "path_available": true,
-        "reason": null,
-        "n_quotes_in_window": 2,
-        "start_value": 18.25,
-        "start_as_of": "2026-12-02T20:50:46Z",
-        "start_is_pre_window_baseline": false,
-        "end_value": 18.38,
-        "end_as_of": "2026-12-02T21:15:01Z",
-        "span_minutes": 24.2,
-        "change_pct": 0.7123,
-        "sampled_high": 18.38,
-        "sampled_low": 18.25
+        "path_available": false,
+        "reason": "no_new_recent_path_quotes",
+        "n_quotes_in_window": 0
       }
     },
     "EWY": {
@@ -728,18 +715,9 @@
         "currency": "USD"
       },
       "path": {
-        "path_available": true,
-        "reason": null,
-        "n_quotes_in_window": 2,
-        "start_value": 148.28,
-        "start_as_of": "2026-12-02T20:59:59Z",
-        "start_is_pre_window_baseline": false,
-        "end_value": 148.3,
-        "end_as_of": "2026-12-02T21:00:00Z",
-        "span_minutes": 0.0,
-        "change_pct": 0.0135,
-        "sampled_high": 148.3,
-        "sampled_low": 148.28
+        "path_available": false,
+        "reason": "no_new_recent_path_quotes",
+        "n_quotes_in_window": 0
       }
     },
     "SOXX": {
@@ -757,10 +735,8 @@
       },
       "path": {
         "path_available": false,
-        "reason": "single_quote_only",
-        "n_quotes_in_window": 1,
-        "last_as_of": "2026-12-02T21:00:00Z",
-        "last_value": 141.16
+        "reason": "no_new_recent_path_quotes",
+        "n_quotes_in_window": 0
       }
     },
     "KWEB": {
@@ -777,18 +753,9 @@
         "currency": "USD"
       },
       "path": {
-        "path_available": true,
-        "reason": null,
-        "n_quotes_in_window": 2,
-        "start_value": 21.76,
-        "start_as_of": "2026-12-02T20:59:56Z",
-        "start_is_pre_window_baseline": false,
-        "end_value": 21.75,
-        "end_as_of": "2026-12-02T21:00:00Z",
-        "span_minutes": 0.1,
-        "change_pct": -0.046,
-        "sampled_high": 21.76,
-        "sampled_low": 21.75
+        "path_available": false,
+        "reason": "no_new_recent_path_quotes",
+        "n_quotes_in_window": 0
       }
     },
     "XLF": {
@@ -805,18 +772,9 @@
         "currency": "USD"
       },
       "path": {
-        "path_available": true,
-        "reason": null,
-        "n_quotes_in_window": 2,
-        "start_value": 57.22,
-        "start_as_of": "2026-12-02T20:59:59Z",
-        "start_is_pre_window_baseline": false,
-        "end_value": 57.21,
-        "end_as_of": "2026-12-02T21:00:00Z",
-        "span_minutes": 0.0,
-        "change_pct": -0.0175,
-        "sampled_high": 57.22,
-        "sampled_low": 57.21
+        "path_available": false,
+        "reason": "no_new_recent_path_quotes",
+        "n_quotes_in_window": 0
       }
     },
     "XLI": {
@@ -833,18 +791,9 @@
         "currency": "USD"
       },
       "path": {
-        "path_available": true,
-        "reason": null,
-        "n_quotes_in_window": 2,
-        "start_value": 170.87,
-        "start_as_of": "2026-12-02T20:59:59Z",
-        "start_is_pre_window_baseline": false,
-        "end_value": 170.88,
-        "end_as_of": "2026-12-02T21:00:00Z",
-        "span_minutes": 0.0,
-        "change_pct": 0.0059,
-        "sampled_high": 170.88,
-        "sampled_low": 170.87
+        "path_available": false,
+        "reason": "no_new_recent_path_quotes",
+        "n_quotes_in_window": 0
       }
     },
     "XLY": {
@@ -861,18 +810,9 @@
         "currency": "USD"
       },
       "path": {
-        "path_available": true,
-        "reason": null,
-        "n_quotes_in_window": 2,
-        "start_value": 121.3,
-        "start_as_of": "2026-12-02T20:59:57Z",
-        "start_is_pre_window_baseline": false,
-        "end_value": 121.36,
-        "end_as_of": "2026-12-02T21:00:00Z",
-        "span_minutes": 0.1,
-        "change_pct": 0.0495,
-        "sampled_high": 121.36,
-        "sampled_low": 121.3
+        "path_available": false,
+        "reason": "no_new_recent_path_quotes",
+        "n_quotes_in_window": 0
       }
     },
     "XLP": {
@@ -889,18 +829,9 @@
         "currency": "USD"
       },
       "path": {
-        "path_available": true,
-        "reason": null,
-        "n_quotes_in_window": 2,
-        "start_value": 91.66,
-        "start_as_of": "2026-12-02T20:59:58Z",
-        "start_is_pre_window_baseline": false,
-        "end_value": 91.67,
-        "end_as_of": "2026-12-02T21:00:00Z",
-        "span_minutes": 0.0,
-        "change_pct": 0.0109,
-        "sampled_high": 91.67,
-        "sampled_low": 91.66
+        "path_available": false,
+        "reason": "no_new_recent_path_quotes",
+        "n_quotes_in_window": 0
       }
     },
     "XLE": {
@@ -918,10 +849,8 @@
       },
       "path": {
         "path_available": false,
-        "reason": "single_quote_only",
-        "n_quotes_in_window": 1,
-        "last_as_of": "2026-12-02T21:00:00Z",
-        "last_value": 63.64
+        "reason": "no_new_recent_path_quotes",
+        "n_quotes_in_window": 0
       }
     },
     "MAGS": {
@@ -938,18 +867,9 @@
         "currency": "USD"
       },
       "path": {
-        "path_available": true,
-        "reason": null,
-        "n_quotes_in_window": 2,
-        "start_value": 67.88,
-        "start_as_of": "2026-12-02T20:59:58Z",
-        "start_is_pre_window_baseline": false,
-        "end_value": 67.88,
-        "end_as_of": "2026-12-02T21:00:00Z",
-        "span_minutes": 0.0,
-        "change_pct": 0.0,
-        "sampled_high": 67.88,
-        "sampled_low": 67.88
+        "path_available": false,
+        "reason": "no_new_recent_path_quotes",
+        "n_quotes_in_window": 0
       }
     },
     "QTUP": {
@@ -966,18 +886,9 @@
         "currency": "USD"
       },
       "path": {
-        "path_available": true,
-        "reason": null,
-        "n_quotes_in_window": 2,
-        "start_value": 10.7,
-        "start_as_of": "2026-12-02T20:59:46Z",
-        "start_is_pre_window_baseline": false,
-        "end_value": 10.73,
-        "end_as_of": "2026-12-02T21:00:00Z",
-        "span_minutes": 0.2,
-        "change_pct": 0.2804,
-        "sampled_high": 10.73,
-        "sampled_low": 10.7
+        "path_available": false,
+        "reason": "no_new_recent_path_quotes",
+        "n_quotes_in_window": 0
       }
     },
     "WARP": {
@@ -994,18 +905,9 @@
         "currency": "USD"
       },
       "path": {
-        "path_available": true,
-        "reason": null,
-        "n_quotes_in_window": 2,
-        "start_value": 18.141,
-        "start_as_of": "2026-12-02T20:54:43Z",
-        "start_is_pre_window_baseline": false,
-        "end_value": 18.141,
-        "end_as_of": "2026-12-02T21:00:00Z",
-        "span_minutes": 5.3,
-        "change_pct": 0.0,
-        "sampled_high": 18.141,
-        "sampled_low": 18.141
+        "path_available": false,
+        "reason": "no_new_recent_path_quotes",
+        "n_quotes_in_window": 0
       }
     },
     "JOUL": {
@@ -1023,10 +925,8 @@
       },
       "path": {
         "path_available": false,
-        "reason": "single_quote_only",
-        "n_quotes_in_window": 1,
-        "last_as_of": "2026-12-02T20:50:40Z",
-        "last_value": 20.3901
+        "reason": "no_new_recent_path_quotes",
+        "n_quotes_in_window": 0
       }
     },
     "LYTE": {
@@ -1043,18 +943,9 @@
         "currency": "USD"
       },
       "path": {
-        "path_available": true,
-        "reason": null,
-        "n_quotes_in_window": 2,
-        "start_value": 16.513,
-        "start_as_of": "2026-12-02T20:59:58Z",
-        "start_is_pre_window_baseline": false,
-        "end_value": 16.49,
-        "end_as_of": "2026-12-02T21:00:00Z",
-        "span_minutes": 0.0,
-        "change_pct": -0.1393,
-        "sampled_high": 16.513,
-        "sampled_low": 16.49
+        "path_available": false,
+        "reason": "no_new_recent_path_quotes",
+        "n_quotes_in_window": 0
       }
     },
     "NLR": {
@@ -1071,18 +962,9 @@
         "currency": "USD"
       },
       "path": {
-        "path_available": true,
-        "reason": null,
-        "n_quotes_in_window": 2,
-        "start_value": 84.811,
-        "start_as_of": "2026-12-02T20:59:58Z",
-        "start_is_pre_window_baseline": false,
-        "end_value": 84.96,
-        "end_as_of": "2026-12-02T21:00:00Z",
-        "span_minutes": 0.0,
-        "change_pct": 0.1757,
-        "sampled_high": 84.96,
-        "sampled_low": 84.811
+        "path_available": false,
+        "reason": "no_new_recent_path_quotes",
+        "n_quotes_in_window": 0
       }
     },
     "XBI": {
@@ -1099,18 +981,9 @@
         "currency": "USD"
       },
       "path": {
-        "path_available": true,
-        "reason": null,
-        "n_quotes_in_window": 2,
-        "start_value": 164.22,
-        "start_as_of": "2026-12-02T20:59:59Z",
-        "start_is_pre_window_baseline": false,
-        "end_value": 164.29,
-        "end_as_of": "2026-12-02T21:00:00Z",
-        "span_minutes": 0.0,
-        "change_pct": 0.0426,
-        "sampled_high": 164.29,
-        "sampled_low": 164.22
+        "path_available": false,
+        "reason": "no_new_recent_path_quotes",
+        "n_quotes_in_window": 0
       }
     },
     "HUMN": {
@@ -1127,18 +1000,9 @@
         "currency": "USD"
       },
       "path": {
-        "path_available": true,
-        "reason": null,
-        "n_quotes_in_window": 2,
-        "start_value": 27.88,
-        "start_as_of": "2026-12-02T20:59:33Z",
-        "start_is_pre_window_baseline": false,
-        "end_value": 27.89,
-        "end_as_of": "2026-12-02T21:00:00Z",
-        "span_minutes": 0.5,
-        "change_pct": 0.0359,
-        "sampled_high": 27.89,
-        "sampled_low": 27.88
+        "path_available": false,
+        "reason": "no_new_recent_path_quotes",
+        "n_quotes_in_window": 0
       }
     },
     "COPX": {
@@ -1155,18 +1019,9 @@
         "currency": "USD"
       },
       "path": {
-        "path_available": true,
-        "reason": null,
-        "n_quotes_in_window": 2,
-        "start_value": 63.69,
-        "start_as_of": "2026-12-02T20:59:58Z",
-        "start_is_pre_window_baseline": false,
-        "end_value": 63.7,
-        "end_as_of": "2026-12-02T21:00:00Z",
-        "span_minutes": 0.0,
-        "change_pct": 0.0157,
-        "sampled_high": 63.7,
-        "sampled_low": 63.69
+        "path_available": false,
+        "reason": "no_new_recent_path_quotes",
+        "n_quotes_in_window": 0
       }
     },
     "CIBR": {
@@ -1184,10 +1039,8 @@
       },
       "path": {
         "path_available": false,
-        "reason": "single_quote_only",
-        "n_quotes_in_window": 1,
-        "last_as_of": "2026-12-02T21:00:01Z",
-        "last_value": 102.22
+        "reason": "no_new_recent_path_quotes",
+        "n_quotes_in_window": 0
       }
     }
   }
