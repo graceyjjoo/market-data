@@ -1,9 +1,9 @@
 {
   "schema_id": "market-yahoo-monitoring-v1",
-  "source_run_id": "20261204T120524Z-gh47330990642-1",
-  "reference_time": "2026-12-04T12:05:24Z",
-  "window_start": "2026-12-04T10:35:24Z",
-  "window_end": "2026-12-04T12:05:24Z",
+  "source_run_id": "20261204T130557Z-gh47340418639-1",
+  "reference_time": "2026-12-04T13:05:57Z",
+  "window_start": "2026-12-04T11:35:57Z",
+  "window_end": "2026-12-04T13:05:57Z",
   "window_basis": "source as_of (not capture time)",
   "rule": "path_available=false means no measurable path; do NOT read it as 0% change",
   "instruments": {
@@ -22,10 +22,8 @@
       },
       "path": {
         "path_available": false,
-        "reason": "single_quote_only",
-        "n_quotes_in_window": 1,
-        "last_as_of": "2026-12-04T11:05:40Z",
-        "last_value": 5241.55
+        "reason": "no_new_recent_path_quotes",
+        "n_quotes_in_window": 0
       }
     },
     "^KQ11": {
@@ -43,10 +41,8 @@
       },
       "path": {
         "path_available": false,
-        "reason": "single_quote_only",
-        "n_quotes_in_window": 1,
-        "last_as_of": "2026-12-04T11:05:40Z",
-        "last_value": 711.39
+        "reason": "no_new_recent_path_quotes",
+        "n_quotes_in_window": 0
       }
     },
     "^GSPC": {
@@ -360,9 +356,9 @@
       "unit": "KRW_per_USD",
       "series_id": "YAHOO:chart:KRW=X:fx:KRW_per_USD:regularMarketPrice",
       "snapshot": {
-        "value": 1320.75,
-        "as_of": "2026-12-04T12:05:37Z",
-        "day_change_pct": 0.245158,
+        "value": 1319.09,
+        "as_of": "2026-12-04T13:06:11Z",
+        "day_change_pct": 0.119163,
         "previous_close": 1317.52,
         "currency": "KRW"
       },
@@ -370,8 +366,8 @@
         "path_available": false,
         "reason": "single_quote_only",
         "n_quotes_in_window": 1,
-        "last_as_of": "2026-12-04T11:05:42Z",
-        "last_value": 1322.31
+        "last_as_of": "2026-12-04T12:05:37Z",
+        "last_value": 1320.75
       }
     },
     "JPY=X": {
@@ -381,9 +377,9 @@
       "unit": "JPY_per_USD",
       "series_id": "YAHOO:chart:JPY=X:fx:JPY_per_USD:regularMarketPrice",
       "snapshot": {
-        "value": 161.061,
-        "as_of": "2026-12-04T12:05:40Z",
-        "day_change_pct": 0.147989,
+        "value": 161.026,
+        "as_of": "2026-12-04T13:06:13Z",
+        "day_change_pct": 0.126226,
         "previous_close": 160.823,
         "currency": "JPY"
       },
@@ -391,8 +387,8 @@
         "path_available": false,
         "reason": "single_quote_only",
         "n_quotes_in_window": 1,
-        "last_as_of": "2026-12-04T11:05:48Z",
-        "last_value": 161.067
+        "last_as_of": "2026-12-04T12:05:40Z",
+        "last_value": 161.061
       }
     },
     "CNY=X": {
@@ -402,9 +398,9 @@
       "unit": "CNY_per_USD",
       "series_id": "YAHOO:chart:CNY=X:fx:CNY_per_USD:regularMarketPrice",
       "snapshot": {
-        "value": 6.6579,
-        "as_of": "2026-12-04T12:00:23Z",
-        "day_change_pct": 0.099229,
+        "value": 6.6576,
+        "as_of": "2026-12-04T13:00:42Z",
+        "day_change_pct": 0.094718,
         "previous_close": 6.6513,
         "currency": "CNY"
       },
@@ -412,15 +408,15 @@
         "path_available": true,
         "reason": null,
         "n_quotes_in_window": 2,
-        "start_value": 6.6584,
-        "start_as_of": "2026-12-04T11:00:40Z",
+        "start_value": 6.6579,
+        "start_as_of": "2026-12-04T12:00:23Z",
         "start_is_pre_window_baseline": false,
-        "end_value": 6.6579,
-        "end_as_of": "2026-12-04T12:00:23Z",
-        "span_minutes": 59.7,
-        "change_pct": -0.0075,
-        "sampled_high": 6.6584,
-        "sampled_low": 6.6579
+        "end_value": 6.6576,
+        "end_as_of": "2026-12-04T13:00:42Z",
+        "span_minutes": 60.3,
+        "change_pct": -0.0045,
+        "sampled_high": 6.6579,
+        "sampled_low": 6.6576
       }
     },
     "EURUSD=X": {
@@ -430,18 +426,25 @@
       "unit": "USD_per_EUR",
       "series_id": "YAHOO:chart:EURUSD=X:fx:USD_per_EUR:regularMarketPrice",
       "snapshot": {
-        "value": 1.0807,
-        "as_of": "2026-12-04T12:05:33Z",
-        "day_change_pct": -0.129378,
+        "value": 1.0804,
+        "as_of": "2026-12-04T13:05:29Z",
+        "day_change_pct": -0.157102,
         "previous_close": 1.0821,
         "currency": "USD"
       },
       "path": {
-        "path_available": false,
-        "reason": "single_quote_only",
-        "n_quotes_in_window": 1,
-        "last_as_of": "2026-12-04T11:05:32Z",
-        "last_value": 1.0798
+        "path_available": true,
+        "reason": null,
+        "n_quotes_in_window": 2,
+        "start_value": 1.0807,
+        "start_as_of": "2026-12-04T12:05:33Z",
+        "start_is_pre_window_baseline": false,
+        "end_value": 1.0804,
+        "end_as_of": "2026-12-04T13:05:29Z",
+        "span_minutes": 59.9,
+        "change_pct": -0.0278,
+        "sampled_high": 1.0807,
+        "sampled_low": 1.0804
       }
     },
     "JPYKRW=X": {
@@ -451,9 +454,9 @@
       "unit": "KRW_per_JPY",
       "series_id": "YAHOO:chart:JPYKRW=X:fx:KRW_per_JPY:regularMarketPrice",
       "snapshot": {
-        "value": 8.181,
-        "as_of": "2026-12-04T12:01:33Z",
-        "day_change_pct": 0.122384,
+        "value": 8.172,
+        "as_of": "2026-12-04T13:01:29Z",
+        "day_change_pct": 0.012238,
         "previous_close": 8.171,
         "currency": "KRW"
       },
@@ -461,15 +464,15 @@
         "path_available": true,
         "reason": null,
         "n_quotes_in_window": 2,
-        "start_value": 8.185,
-        "start_as_of": "2026-12-04T11:01:32Z",
+        "start_value": 8.181,
+        "start_as_of": "2026-12-04T12:01:33Z",
         "start_is_pre_window_baseline": false,
-        "end_value": 8.181,
-        "end_as_of": "2026-12-04T12:01:33Z",
-        "span_minutes": 60.0,
-        "change_pct": -0.0489,
-        "sampled_high": 8.185,
-        "sampled_low": 8.181
+        "end_value": 8.172,
+        "end_as_of": "2026-12-04T13:01:29Z",
+        "span_minutes": 59.9,
+        "change_pct": -0.11,
+        "sampled_high": 8.181,
+        "sampled_low": 8.172
       }
     },
     "NQ=F": {
@@ -479,9 +482,9 @@
       "unit": "index_points",
       "series_id": "YAHOO:chart:NQ=F:futures:index_points:regularMarketPrice",
       "snapshot": {
-        "value": 27159.5,
-        "as_of": "2026-12-04T11:55:43Z",
-        "day_change_pct": -1.797046,
+        "value": 27223.5,
+        "as_of": "2026-12-04T12:56:16Z",
+        "day_change_pct": -1.565636,
         "previous_close": 27656.5,
         "currency": "USD"
       },
@@ -489,15 +492,15 @@
         "path_available": true,
         "reason": null,
         "n_quotes_in_window": 2,
-        "start_value": 27123.75,
-        "start_as_of": "2026-12-04T10:55:52Z",
+        "start_value": 27159.5,
+        "start_as_of": "2026-12-04T11:55:43Z",
         "start_is_pre_window_baseline": false,
-        "end_value": 27159.5,
-        "end_as_of": "2026-12-04T11:55:43Z",
-        "span_minutes": 59.9,
-        "change_pct": 0.1318,
-        "sampled_high": 27159.5,
-        "sampled_low": 27123.75,
+        "end_value": 27223.5,
+        "end_as_of": "2026-12-04T12:56:16Z",
+        "span_minutes": 60.5,
+        "change_pct": 0.2356,
+        "sampled_high": 27223.5,
+        "sampled_low": 27159.5,
         "contract_verified": false,
         "contract_note": "Yahoo continuous futures symbol; contract roll not verified"
       }
@@ -509,9 +512,9 @@
       "unit": "index_points",
       "series_id": "YAHOO:chart:ES=F:futures:index_points:regularMarketPrice",
       "snapshot": {
-        "value": 7372.25,
-        "as_of": "2026-12-04T11:55:42Z",
-        "day_change_pct": -0.583238,
+        "value": 7377.0,
+        "as_of": "2026-12-04T12:56:17Z",
+        "day_change_pct": -0.519183,
         "previous_close": 7415.5,
         "currency": "USD"
       },
@@ -519,15 +522,15 @@
         "path_available": true,
         "reason": null,
         "n_quotes_in_window": 2,
-        "start_value": 7359.25,
-        "start_as_of": "2026-12-04T10:55:50Z",
+        "start_value": 7372.25,
+        "start_as_of": "2026-12-04T11:55:42Z",
         "start_is_pre_window_baseline": false,
-        "end_value": 7372.25,
-        "end_as_of": "2026-12-04T11:55:42Z",
-        "span_minutes": 59.9,
-        "change_pct": 0.1766,
-        "sampled_high": 7372.25,
-        "sampled_low": 7359.25,
+        "end_value": 7377.0,
+        "end_as_of": "2026-12-04T12:56:17Z",
+        "span_minutes": 60.6,
+        "change_pct": 0.0644,
+        "sampled_high": 7377.0,
+        "sampled_low": 7372.25,
         "contract_verified": false,
         "contract_note": "Yahoo continuous futures symbol; contract roll not verified"
       }
@@ -539,9 +542,9 @@
       "unit": "USD_per_barrel",
       "series_id": "YAHOO:chart:CL=F:futures:USD_per_barrel:regularMarketPrice",
       "snapshot": {
-        "value": 82.39,
-        "as_of": "2026-12-04T11:55:46Z",
-        "day_change_pct": -2.33523,
+        "value": 82.3,
+        "as_of": "2026-12-04T12:56:10Z",
+        "day_change_pct": -2.441916,
         "previous_close": 84.36,
         "currency": "USD"
       },
@@ -549,15 +552,15 @@
         "path_available": true,
         "reason": null,
         "n_quotes_in_window": 2,
-        "start_value": 82.65,
-        "start_as_of": "2026-12-04T10:55:45Z",
+        "start_value": 82.39,
+        "start_as_of": "2026-12-04T11:55:46Z",
         "start_is_pre_window_baseline": false,
-        "end_value": 82.39,
-        "end_as_of": "2026-12-04T11:55:46Z",
-        "span_minutes": 60.0,
-        "change_pct": -0.3146,
-        "sampled_high": 82.65,
-        "sampled_low": 82.39,
+        "end_value": 82.3,
+        "end_as_of": "2026-12-04T12:56:10Z",
+        "span_minutes": 60.4,
+        "change_pct": -0.1092,
+        "sampled_high": 82.39,
+        "sampled_low": 82.3,
         "contract_verified": false,
         "contract_note": "Yahoo continuous futures symbol; contract roll not verified"
       }
@@ -569,9 +572,9 @@
       "unit": "USD_per_troy_ounce",
       "series_id": "YAHOO:chart:GC=F:futures:USD_per_troy_ounce:regularMarketPrice",
       "snapshot": {
-        "value": 3680.4,
-        "as_of": "2026-12-04T11:55:42Z",
-        "day_change_pct": -2.399958,
+        "value": 3673.9,
+        "as_of": "2026-12-04T12:56:14Z",
+        "day_change_pct": -2.57233,
         "previous_close": 3770.9,
         "currency": "USD"
       },
@@ -579,15 +582,15 @@
         "path_available": true,
         "reason": null,
         "n_quotes_in_window": 2,
-        "start_value": 3667.6,
-        "start_as_of": "2026-12-04T10:55:51Z",
+        "start_value": 3680.4,
+        "start_as_of": "2026-12-04T11:55:42Z",
         "start_is_pre_window_baseline": false,
-        "end_value": 3680.4,
-        "end_as_of": "2026-12-04T11:55:42Z",
-        "span_minutes": 59.9,
-        "change_pct": 0.349,
+        "end_value": 3673.9,
+        "end_as_of": "2026-12-04T12:56:14Z",
+        "span_minutes": 60.5,
+        "change_pct": -0.1766,
         "sampled_high": 3680.4,
-        "sampled_low": 3667.6,
+        "sampled_low": 3673.9,
         "contract_verified": false,
         "contract_note": "Yahoo continuous futures symbol; contract roll not verified"
       }
@@ -599,9 +602,9 @@
       "unit": "USD_per_pound",
       "series_id": "YAHOO:chart:HG=F:futures:USD_per_pound:regularMarketPrice",
       "snapshot": {
-        "value": 5.5885,
-        "as_of": "2026-12-04T11:55:44Z",
-        "day_change_pct": -1.878676,
+        "value": 5.5755,
+        "as_of": "2026-12-04T12:56:17Z",
+        "day_change_pct": -2.106927,
         "previous_close": 5.6955,
         "currency": "USD"
       },
@@ -609,15 +612,15 @@
         "path_available": true,
         "reason": null,
         "n_quotes_in_window": 2,
-        "start_value": 5.5785,
-        "start_as_of": "2026-12-04T10:55:37Z",
+        "start_value": 5.5885,
+        "start_as_of": "2026-12-04T11:55:44Z",
         "start_is_pre_window_baseline": false,
-        "end_value": 5.5885,
-        "end_as_of": "2026-12-04T11:55:44Z",
-        "span_minutes": 60.1,
-        "change_pct": 0.1793,
+        "end_value": 5.5755,
+        "end_as_of": "2026-12-04T12:56:17Z",
+        "span_minutes": 60.5,
+        "change_pct": -0.2326,
         "sampled_high": 5.5885,
-        "sampled_low": 5.5785,
+        "sampled_low": 5.5755,
         "contract_verified": false,
         "contract_note": "Yahoo continuous futures symbol; contract roll not verified"
       }
@@ -629,9 +632,9 @@
       "unit": "USD_per_MMBtu",
       "series_id": "YAHOO:chart:NG=F:futures:USD_per_MMBtu:regularMarketPrice",
       "snapshot": {
-        "value": 3.657,
-        "as_of": "2026-12-04T11:55:16Z",
-        "day_change_pct": -0.05466,
+        "value": 3.62,
+        "as_of": "2026-12-04T12:56:00Z",
+        "day_change_pct": -1.065865,
         "previous_close": 3.659,
         "currency": "USD"
       },
@@ -639,15 +642,15 @@
         "path_available": true,
         "reason": null,
         "n_quotes_in_window": 2,
-        "start_value": 3.656,
-        "start_as_of": "2026-12-04T10:55:45Z",
+        "start_value": 3.657,
+        "start_as_of": "2026-12-04T11:55:16Z",
         "start_is_pre_window_baseline": false,
-        "end_value": 3.657,
-        "end_as_of": "2026-12-04T11:55:16Z",
-        "span_minutes": 59.5,
-        "change_pct": 0.0274,
+        "end_value": 3.62,
+        "end_as_of": "2026-12-04T12:56:00Z",
+        "span_minutes": 60.7,
+        "change_pct": -1.0118,
         "sampled_high": 3.657,
-        "sampled_low": 3.656,
+        "sampled_low": 3.62,
         "contract_verified": false,
         "contract_note": "Yahoo continuous futures symbol; contract roll not verified"
       }
@@ -659,9 +662,9 @@
       "unit": "index_points",
       "series_id": "YAHOO:chart:^VIX:index:index_points:regularMarketPrice",
       "snapshot": {
-        "value": 20.11,
-        "as_of": "2026-12-04T11:50:46Z",
-        "day_change_pct": 8.938245,
+        "value": 19.91,
+        "as_of": "2026-12-04T12:51:16Z",
+        "day_change_pct": 7.854821,
         "previous_close": 18.46,
         "currency": "USD"
       },
@@ -669,15 +672,15 @@
         "path_available": true,
         "reason": null,
         "n_quotes_in_window": 2,
-        "start_value": 20.47,
-        "start_as_of": "2026-12-04T10:50:46Z",
+        "start_value": 20.11,
+        "start_as_of": "2026-12-04T11:50:46Z",
         "start_is_pre_window_baseline": false,
-        "end_value": 20.11,
-        "end_as_of": "2026-12-04T11:50:46Z",
-        "span_minutes": 60.0,
-        "change_pct": -1.7587,
-        "sampled_high": 20.47,
-        "sampled_low": 20.11
+        "end_value": 19.91,
+        "end_as_of": "2026-12-04T12:51:16Z",
+        "span_minutes": 60.5,
+        "change_pct": -0.9945,
+        "sampled_high": 20.11,
+        "sampled_low": 19.91
       }
     },
     "EWY": {
