@@ -1,9 +1,9 @@
 {
   "schema_id": "market-yahoo-monitoring-v1",
-  "source_run_id": "20261206T190518Z-gh47689222389-1",
-  "reference_time": "2026-12-06T19:05:18Z",
-  "window_start": "2026-12-06T17:35:18Z",
-  "window_end": "2026-12-06T19:05:18Z",
+  "source_run_id": "20261206T191512Z-gh47690270900-1",
+  "reference_time": "2026-12-06T19:15:12Z",
+  "window_start": "2026-12-06T17:45:12Z",
+  "window_end": "2026-12-06T19:15:12Z",
   "window_basis": "source as_of (not capture time)",
   "rule": "path_available=false means no measurable path; do NOT read it as 0% change",
   "instruments": {
@@ -417,18 +417,25 @@
       "unit": "USD_per_EUR",
       "series_id": "YAHOO:chart:EURUSD=X:fx:USD_per_EUR:regularMarketPrice",
       "snapshot": {
-        "value": 1.0818,
-        "as_of": "2026-12-06T19:05:08Z",
-        "day_change_pct": -0.027724,
+        "value": 1.082,
+        "as_of": "2026-12-06T19:15:08Z",
+        "day_change_pct": -0.009241,
         "previous_close": 1.0821,
         "currency": "USD"
       },
       "path": {
-        "path_available": false,
-        "reason": "single_quote_only",
-        "n_quotes_in_window": 1,
-        "last_as_of": "2026-12-06T19:05:08Z",
-        "last_value": 1.0818
+        "path_available": true,
+        "reason": null,
+        "n_quotes_in_window": 2,
+        "start_value": 1.0818,
+        "start_as_of": "2026-12-06T19:05:08Z",
+        "start_is_pre_window_baseline": false,
+        "end_value": 1.082,
+        "end_as_of": "2026-12-06T19:15:08Z",
+        "span_minutes": 10.0,
+        "change_pct": 0.0185,
+        "sampled_high": 1.082,
+        "sampled_low": 1.0818
       }
     },
     "JPYKRW=X": {
