@@ -1,845 +1,18 @@
 {
   "schema_id": "market-yahoo-reporting-v1",
-  "source_run_id": "20261208T090523Z-gh48025796916-1",
-  "reference_time": "2026-12-08T09:05:23Z",
+  "source_run_id": "20261208T100521Z-gh48036016645-1",
+  "reference_time": "2026-12-08T10:05:21Z",
   "window_basis": "source as_of; change = last quote <= window_end vs last quote <= window_start (baseline, up to 4 days back)",
   "windows": [
-    {
-      "report": "morning",
-      "report_time_kst": "07:00",
-      "window_start": "2026-12-07T09:30:00Z",
-      "window_end": "2026-12-07T21:30:00Z",
-      "cutoff_reached_at_collection": true,
-      "last_collection_before_cutoff": "20261207T210521Z-gh47918803548-1",
-      "last_collection_before_cutoff_gap_minutes": 24.6,
-      "note": null,
-      "instruments": {
-        "^KS11": {
-          "name": "KOSPI",
-          "group": "korea",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 1,
-            "start_value": 5223.94,
-            "start_as_of": "2026-12-07T06:32:50Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 5223.94,
-            "end_as_of": "2026-12-07T11:05:40Z",
-            "span_minutes": 272.8,
-            "change_pct": 0.0,
-            "sampled_high": 5223.94,
-            "sampled_low": 5223.94
-          }
-        },
-        "^KQ11": {
-          "name": "KOSDAQ",
-          "group": "korea",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 1,
-            "start_value": 707.27,
-            "start_as_of": "2026-12-07T06:33:00Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 707.27,
-            "end_as_of": "2026-12-07T11:05:40Z",
-            "span_minutes": 272.7,
-            "change_pct": 0.0,
-            "sampled_high": 707.27,
-            "sampled_low": 707.27
-          }
-        },
-        "^GSPC": {
-          "name": "S&P 500",
-          "group": "us_index",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 7,
-            "start_value": 7297.07,
-            "start_as_of": "2026-12-04T21:45:25Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 7222.54,
-            "end_as_of": "2026-12-07T21:05:18Z",
-            "span_minutes": 4279.9,
-            "change_pct": -1.0214,
-            "sampled_high": 7297.07,
-            "sampled_low": 7206.14
-          }
-        },
-        "^NDX": {
-          "name": "Nasdaq 100",
-          "group": "us_index",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 7,
-            "start_value": 26895.387,
-            "start_as_of": "2026-12-04T22:15:59Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 26454.184,
-            "end_as_of": "2026-12-07T21:05:23Z",
-            "span_minutes": 4249.4,
-            "change_pct": -1.6404,
-            "sampled_high": 26895.387,
-            "sampled_low": 26371.469
-          }
-        },
-        "^SOX": {
-          "name": "PHLX Semiconductor Index",
-          "group": "us_index",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 7,
-            "start_value": 9362.482,
-            "start_as_of": "2026-12-04T22:15:59Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 8991.846,
-            "end_as_of": "2026-12-07T21:05:22Z",
-            "span_minutes": 4249.4,
-            "change_pct": -3.9587,
-            "sampled_high": 9362.482,
-            "sampled_low": 8950.021
-          }
-        },
-        "^RUT": {
-          "name": "Russell 2000",
-          "group": "us_index",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 7,
-            "start_value": 2772.905,
-            "start_as_of": "2026-12-04T21:30:12Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 2723.5925,
-            "end_as_of": "2026-12-07T20:50:20Z",
-            "span_minutes": 4280.1,
-            "change_pct": -1.7784,
-            "sampled_high": 2772.905,
-            "sampled_low": 2723.5925
-          }
-        },
-        "^IXIC": {
-          "name": "Nasdaq Composite",
-          "group": "us_index",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 7,
-            "start_value": 24186.78,
-            "start_as_of": "2026-12-04T22:15:59Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 23826.035,
-            "end_as_of": "2026-12-07T21:05:21Z",
-            "span_minutes": 4249.4,
-            "change_pct": -1.4915,
-            "sampled_high": 24186.78,
-            "sampled_low": 23746.396
-          }
-        },
-        "^N225": {
-          "name": "Nikkei 225",
-          "group": "asia",
-          "path": {
-            "path_available": false,
-            "reason": "no_new_recent_path_quotes",
-            "n_quotes_in_window": 0,
-            "last_as_of": "2026-12-07T06:45:03Z",
-            "last_value": 59623.36
-          }
-        },
-        "^HSI": {
-          "name": "Hang Seng",
-          "group": "asia",
-          "path": {
-            "path_available": false,
-            "reason": "no_new_recent_path_quotes",
-            "n_quotes_in_window": 0,
-            "last_as_of": "2026-12-07T08:08:30Z",
-            "last_value": 22351.86
-          }
-        },
-        "HSTECH.HK": {
-          "name": "Hang Seng TECH",
-          "group": "asia",
-          "path": {
-            "path_available": false,
-            "reason": "no_new_recent_path_quotes",
-            "n_quotes_in_window": 0,
-            "last_as_of": "2026-12-07T08:08:30Z",
-            "last_value": 3502.17
-          }
-        },
-        "000300.SS": {
-          "name": "CSI 300",
-          "group": "asia",
-          "path": {
-            "path_available": false,
-            "reason": "no_new_recent_path_quotes",
-            "n_quotes_in_window": 0,
-            "last_as_of": "2026-12-07T07:00:30Z",
-            "last_value": 3994.1096
-          }
-        },
-        "000001.SS": {
-          "name": "Shanghai Composite",
-          "group": "asia",
-          "path": {
-            "path_available": false,
-            "reason": "no_new_recent_path_quotes",
-            "n_quotes_in_window": 0,
-            "last_as_of": "2026-12-07T07:00:24Z",
-            "last_value": 3600.621
-          }
-        },
-        "399001.SZ": {
-          "name": "Shenzhen Component",
-          "group": "asia",
-          "path": {
-            "path_available": false,
-            "reason": "no_new_recent_path_quotes",
-            "n_quotes_in_window": 0,
-            "last_as_of": "2026-12-07T08:29:01Z",
-            "last_value": 10599.238
-          }
-        },
-        "1306.T": {
-          "name": "TOPIX ETF proxy (not spot index)",
-          "group": "asia",
-          "path": {
-            "path_available": false,
-            "reason": "no_new_recent_path_quotes",
-            "n_quotes_in_window": 0,
-            "last_as_of": "2026-12-07T06:30:00Z",
-            "last_value": 409.2
-          }
-        },
-        "^IRX": {
-          "name": "US 13-week Treasury yield (Yahoo proxy)",
-          "group": "rates",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 9,
-            "start_value": 4.218,
-            "start_as_of": "2026-12-04T19:59:54Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 4.232,
-            "end_as_of": "2026-12-07T19:59:52Z",
-            "span_minutes": 4320.0,
-            "change_pct": 0.3319,
-            "sampled_high": 4.237,
-            "sampled_low": 4.218
-          }
-        },
-        "^FVX": {
-          "name": "US 5-year Treasury yield (Yahoo proxy)",
-          "group": "rates",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 9,
-            "start_value": 4.859,
-            "start_as_of": "2026-12-04T19:59:54Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 4.837,
-            "end_as_of": "2026-12-07T19:59:52Z",
-            "span_minutes": 4320.0,
-            "change_pct": -0.4528,
-            "sampled_high": 4.859,
-            "sampled_low": 4.837
-          }
-        },
-        "^TNX": {
-          "name": "US 10-year Treasury yield (Yahoo proxy)",
-          "group": "rates",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 9,
-            "start_value": 5.022,
-            "start_as_of": "2026-12-04T19:59:54Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 5.004,
-            "end_as_of": "2026-12-07T19:59:52Z",
-            "span_minutes": 4320.0,
-            "change_pct": -0.3584,
-            "sampled_high": 5.024,
-            "sampled_low": 5.004
-          }
-        },
-        "^TYX": {
-          "name": "US 30-year Treasury yield (Yahoo proxy)",
-          "group": "rates",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 9,
-            "start_value": 5.378,
-            "start_as_of": "2026-12-04T19:59:54Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 5.366,
-            "end_as_of": "2026-12-07T19:59:52Z",
-            "span_minutes": 4320.0,
-            "change_pct": -0.2231,
-            "sampled_high": 5.385,
-            "sampled_low": 5.366
-          }
-        },
-        "KRW=X": {
-          "name": "USD/KRW",
-          "group": "fx",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 14,
-            "start_value": 1311.58,
-            "start_as_of": "2026-12-07T09:05:30Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 1312.84,
-            "end_as_of": "2026-12-07T21:05:30Z",
-            "span_minutes": 720.0,
-            "change_pct": 0.0961,
-            "sampled_high": 1313.38,
-            "sampled_low": 1311.18
-          }
-        },
-        "JPY=X": {
-          "name": "USD/JPY",
-          "group": "fx",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 14,
-            "start_value": 160.493,
-            "start_as_of": "2026-12-07T09:05:36Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 160.392,
-            "end_as_of": "2026-12-07T21:05:36Z",
-            "span_minutes": 720.0,
-            "change_pct": -0.0629,
-            "sampled_high": 160.493,
-            "sampled_low": 160.248
-          }
-        },
-        "CNY=X": {
-          "name": "USD/CNY",
-          "group": "fx",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 12,
-            "start_value": 6.6648,
-            "start_as_of": "2026-12-07T09:05:27Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 6.6661,
-            "end_as_of": "2026-12-07T20:02:09Z",
-            "span_minutes": 656.7,
-            "change_pct": 0.0195,
-            "sampled_high": 6.6661,
-            "sampled_low": 6.6526
-          }
-        },
-        "EURUSD=X": {
-          "name": "EUR/USD",
-          "group": "fx",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 14,
-            "start_value": 1.086,
-            "start_as_of": "2026-12-07T09:05:08Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 1.0873,
-            "end_as_of": "2026-12-07T21:05:08Z",
-            "span_minutes": 720.0,
-            "change_pct": 0.1197,
-            "sampled_high": 1.0878,
-            "sampled_low": 1.0859
-          }
-        },
-        "JPYKRW=X": {
-          "name": "JPY/KRW",
-          "group": "fx",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 13,
-            "start_value": 8.149,
-            "start_as_of": "2026-12-07T09:03:08Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 8.162,
-            "end_as_of": "2026-12-07T21:03:08Z",
-            "span_minutes": 720.0,
-            "change_pct": 0.1595,
-            "sampled_high": 8.17,
-            "sampled_low": 8.149
-          }
-        },
-        "NQ=F": {
-          "name": "E-mini Nasdaq 100 futures",
-          "group": "futures",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 14,
-            "start_value": 26828.75,
-            "start_as_of": "2026-12-07T08:55:37Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 26489.5,
-            "end_as_of": "2026-12-07T20:55:40Z",
-            "span_minutes": 720.0,
-            "change_pct": -1.2645,
-            "sampled_high": 26865.25,
-            "sampled_low": 26391.0
-          }
-        },
-        "ES=F": {
-          "name": "E-mini S&P 500 futures",
-          "group": "futures",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 14,
-            "start_value": 7298.5,
-            "start_as_of": "2026-12-07T08:55:40Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 7227.5,
-            "end_as_of": "2026-12-07T20:55:42Z",
-            "span_minutes": 720.0,
-            "change_pct": -0.9728,
-            "sampled_high": 7308.25,
-            "sampled_low": 7211.25
-          }
-        },
-        "CL=F": {
-          "name": "WTI crude oil futures",
-          "group": "commodities",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 14,
-            "start_value": 84.67,
-            "start_as_of": "2026-12-07T08:55:43Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 81.31,
-            "end_as_of": "2026-12-07T20:55:41Z",
-            "span_minutes": 720.0,
-            "change_pct": -3.9683,
-            "sampled_high": 84.67,
-            "sampled_low": 81.31
-          }
-        },
-        "GC=F": {
-          "name": "Gold futures",
-          "group": "commodities",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 14,
-            "start_value": 3816.3,
-            "start_as_of": "2026-12-07T08:55:34Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 3803.2,
-            "end_as_of": "2026-12-07T20:55:40Z",
-            "span_minutes": 720.1,
-            "change_pct": -0.3433,
-            "sampled_high": 3816.3,
-            "sampled_low": 3775.5
-          }
-        },
-        "HG=F": {
-          "name": "Copper futures",
-          "group": "commodities",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 14,
-            "start_value": 5.612,
-            "start_as_of": "2026-12-07T08:55:40Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 5.5785,
-            "end_as_of": "2026-12-07T20:55:39Z",
-            "span_minutes": 720.0,
-            "change_pct": -0.5969,
-            "sampled_high": 5.6205,
-            "sampled_low": 5.5505
-          }
-        },
-        "NG=F": {
-          "name": "Natural gas futures",
-          "group": "commodities",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 14,
-            "start_value": 3.504,
-            "start_as_of": "2026-12-07T08:55:36Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 3.495,
-            "end_as_of": "2026-12-07T20:55:31Z",
-            "span_minutes": 719.9,
-            "change_pct": -0.2568,
-            "sampled_high": 3.504,
-            "sampled_low": 3.478
-          }
-        },
-        "^VIX": {
-          "name": "CBOE VIX",
-          "group": "volatility",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 15,
-            "start_value": 21.98,
-            "start_as_of": "2026-12-07T08:50:31Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 23.26,
-            "end_as_of": "2026-12-07T21:15:01Z",
-            "span_minutes": 744.5,
-            "change_pct": 5.8235,
-            "sampled_high": 24.49,
-            "sampled_low": 21.63
-          }
-        },
-        "EWY": {
-          "name": "한국 주식",
-          "group": "etf",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 8,
-            "start_value": 148.08,
-            "start_as_of": "2026-12-04T21:00:01Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 144.15,
-            "end_as_of": "2026-12-07T21:00:00Z",
-            "span_minutes": 4320.0,
-            "change_pct": -2.654,
-            "sampled_high": 148.08,
-            "sampled_low": 143.67
-          }
-        },
-        "SOXX": {
-          "name": "반도체",
-          "group": "etf",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 7,
-            "start_value": 137.6,
-            "start_as_of": "2026-12-04T21:00:00Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 131.86,
-            "end_as_of": "2026-12-07T21:00:00Z",
-            "span_minutes": 4320.0,
-            "change_pct": -4.1715,
-            "sampled_high": 137.6,
-            "sampled_low": 131.27
-          }
-        },
-        "KWEB": {
-          "name": "중국 인터넷",
-          "group": "etf",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 8,
-            "start_value": 21.05,
-            "start_as_of": "2026-12-04T21:00:00Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 21.51,
-            "end_as_of": "2026-12-07T21:00:00Z",
-            "span_minutes": 4320.0,
-            "change_pct": 2.1853,
-            "sampled_high": 21.615,
-            "sampled_low": 21.05
-          }
-        },
-        "XLF": {
-          "name": "금융",
-          "group": "etf",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 7,
-            "start_value": 56.45,
-            "start_as_of": "2026-12-04T21:00:00Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 56.25,
-            "end_as_of": "2026-12-07T21:00:00Z",
-            "span_minutes": 4320.0,
-            "change_pct": -0.3543,
-            "sampled_high": 56.61,
-            "sampled_low": 56.25
-          }
-        },
-        "XLI": {
-          "name": "산업재",
-          "group": "etf",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 8,
-            "start_value": 170.65,
-            "start_as_of": "2026-12-04T21:00:00Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 166.91,
-            "end_as_of": "2026-12-07T21:00:00Z",
-            "span_minutes": 4320.0,
-            "change_pct": -2.1916,
-            "sampled_high": 170.65,
-            "sampled_low": 166.53
-          }
-        },
-        "XLY": {
-          "name": "경기소비재",
-          "group": "etf",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 8,
-            "start_value": 119.95,
-            "start_as_of": "2026-12-04T21:00:00Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 117.33,
-            "end_as_of": "2026-12-07T21:00:00Z",
-            "span_minutes": 4320.0,
-            "change_pct": -2.1842,
-            "sampled_high": 119.95,
-            "sampled_low": 117.33
-          }
-        },
-        "XLP": {
-          "name": "필수소비재",
-          "group": "etf",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 7,
-            "start_value": 92.62,
-            "start_as_of": "2026-12-04T21:00:00Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 92.45,
-            "end_as_of": "2026-12-07T21:00:00Z",
-            "span_minutes": 4320.0,
-            "change_pct": -0.1835,
-            "sampled_high": 93.1,
-            "sampled_low": 92.415
-          }
-        },
-        "XLE": {
-          "name": "에너지",
-          "group": "etf",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 8,
-            "start_value": 62.91,
-            "start_as_of": "2026-12-04T21:00:00Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 62.49,
-            "end_as_of": "2026-12-07T21:00:00Z",
-            "span_minutes": 4320.0,
-            "change_pct": -0.6676,
-            "sampled_high": 63.285,
-            "sampled_low": 62.49
-          }
-        },
-        "MAGS": {
-          "name": "M7(빅테크)",
-          "group": "etf",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 8,
-            "start_value": 65.4,
-            "start_as_of": "2026-12-04T21:00:00Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 64.5,
-            "end_as_of": "2026-12-07T21:00:00Z",
-            "span_minutes": 4320.0,
-            "change_pct": -1.3761,
-            "sampled_high": 65.4,
-            "sampled_low": 64.175
-          }
-        },
-        "QTUP": {
-          "name": "양자컴퓨팅",
-          "group": "etf",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 8,
-            "start_value": 11.205,
-            "start_as_of": "2026-12-04T20:59:45Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 11.18,
-            "end_as_of": "2026-12-07T21:00:00Z",
-            "span_minutes": 4320.2,
-            "change_pct": -0.2231,
-            "sampled_high": 11.33,
-            "sampled_low": 11.08
-          }
-        },
-        "WARP": {
-          "name": "우주산업",
-          "group": "etf",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 8,
-            "start_value": 17.541,
-            "start_as_of": "2026-12-04T21:00:00Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 17.17,
-            "end_as_of": "2026-12-07T21:00:00Z",
-            "span_minutes": 4320.0,
-            "change_pct": -2.115,
-            "sampled_high": 17.541,
-            "sampled_low": 17.13
-          }
-        },
-        "JOUL": {
-          "name": "전력인프라",
-          "group": "etf",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 6,
-            "start_value": 19.7161,
-            "start_as_of": "2026-12-04T20:54:51Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 18.8101,
-            "end_as_of": "2026-12-07T20:04:44Z",
-            "span_minutes": 4269.9,
-            "change_pct": -4.5952,
-            "sampled_high": 19.7161,
-            "sampled_low": 18.74
-          }
-        },
-        "LYTE": {
-          "name": "AI 광통신·포토닉스",
-          "group": "etf",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 8,
-            "start_value": 15.41,
-            "start_as_of": "2026-12-04T21:00:00Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 14.62,
-            "end_as_of": "2026-12-07T21:00:00Z",
-            "span_minutes": 4320.0,
-            "change_pct": -5.1265,
-            "sampled_high": 15.41,
-            "sampled_low": 14.48
-          }
-        },
-        "NLR": {
-          "name": "원전·SMR 밸류체인",
-          "group": "etf",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 8,
-            "start_value": 82.51,
-            "start_as_of": "2026-12-04T21:00:00Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 81.02,
-            "end_as_of": "2026-12-07T21:00:00Z",
-            "span_minutes": 4320.0,
-            "change_pct": -1.8058,
-            "sampled_high": 82.51,
-            "sampled_low": 80.294
-          }
-        },
-        "XBI": {
-          "name": "바이오테크",
-          "group": "etf",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 7,
-            "start_value": 164.49,
-            "start_as_of": "2026-12-04T21:00:00Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 161.6,
-            "end_as_of": "2026-12-07T21:00:00Z",
-            "span_minutes": 4320.0,
-            "change_pct": -1.7569,
-            "sampled_high": 164.49,
-            "sampled_low": 160.49
-          }
-        },
-        "HUMN": {
-          "name": "휴머노이드",
-          "group": "etf",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 8,
-            "start_value": 26.64,
-            "start_as_of": "2026-12-04T21:00:00Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 26.0,
-            "end_as_of": "2026-12-07T21:00:00Z",
-            "span_minutes": 4320.0,
-            "change_pct": -2.4024,
-            "sampled_high": 26.64,
-            "sampled_low": 25.91
-          }
-        },
-        "COPX": {
-          "name": "구리광산",
-          "group": "etf",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 8,
-            "start_value": 63.53,
-            "start_as_of": "2026-12-04T21:00:00Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 63.01,
-            "end_as_of": "2026-12-07T21:00:00Z",
-            "span_minutes": 4320.0,
-            "change_pct": -0.8185,
-            "sampled_high": 63.53,
-            "sampled_low": 62.67
-          }
-        },
-        "CIBR": {
-          "name": "사이버보안",
-          "group": "etf",
-          "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 7,
-            "start_value": 111.47,
-            "start_as_of": "2026-12-04T21:00:01Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 107.64,
-            "end_as_of": "2026-12-07T21:00:01Z",
-            "span_minutes": 4320.0,
-            "change_pct": -3.4359,
-            "sampled_high": 111.47,
-            "sampled_low": 107.49
-          }
-        }
-      }
-    },
     {
       "report": "evening",
       "report_time_kst": "19:00",
       "window_start": "2026-12-07T21:30:00Z",
       "window_end": "2026-12-08T09:30:00Z",
-      "cutoff_reached_at_collection": false,
+      "cutoff_reached_at_collection": true,
       "last_collection_before_cutoff": "20261208T090523Z-gh48025796916-1",
       "last_collection_before_cutoff_gap_minutes": 24.6,
-      "note": "cutoff not yet reached; data ends at latest collection, no interpolation",
+      "note": null,
       "instruments": {
         "^KS11": {
           "name": "KOSPI",
@@ -1143,14 +316,14 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 13,
+            "n_quotes_in_window": 14,
             "start_value": 1312.84,
             "start_as_of": "2026-12-07T21:05:30Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 1322.48,
-            "end_as_of": "2026-12-08T08:05:34Z",
-            "span_minutes": 660.1,
-            "change_pct": 0.7343,
+            "end_value": 1319.88,
+            "end_as_of": "2026-12-08T09:05:38Z",
+            "span_minutes": 720.1,
+            "change_pct": 0.5362,
             "sampled_high": 1322.48,
             "sampled_low": 1312.38
           }
@@ -1161,15 +334,15 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 13,
+            "n_quotes_in_window": 14,
             "start_value": 160.392,
             "start_as_of": "2026-12-07T21:05:36Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 160.508,
-            "end_as_of": "2026-12-08T08:05:37Z",
-            "span_minutes": 660.0,
-            "change_pct": 0.0723,
-            "sampled_high": 160.583,
+            "end_value": 160.597,
+            "end_as_of": "2026-12-08T09:05:39Z",
+            "span_minutes": 720.0,
+            "change_pct": 0.1278,
+            "sampled_high": 160.597,
             "sampled_low": 160.249
           }
         },
@@ -1351,6 +524,616 @@
             "change_pct": -4.2562,
             "sampled_high": 23.26,
             "sampled_low": 22.27
+          }
+        },
+        "EWY": {
+          "name": "한국 주식",
+          "group": "etf",
+          "path": {
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-07T21:00:00Z",
+            "last_value": 144.15
+          }
+        },
+        "SOXX": {
+          "name": "반도체",
+          "group": "etf",
+          "path": {
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-07T21:00:00Z",
+            "last_value": 131.86
+          }
+        },
+        "KWEB": {
+          "name": "중국 인터넷",
+          "group": "etf",
+          "path": {
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-07T21:00:00Z",
+            "last_value": 21.51
+          }
+        },
+        "XLF": {
+          "name": "금융",
+          "group": "etf",
+          "path": {
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-07T21:00:00Z",
+            "last_value": 56.25
+          }
+        },
+        "XLI": {
+          "name": "산업재",
+          "group": "etf",
+          "path": {
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-07T21:00:00Z",
+            "last_value": 166.91
+          }
+        },
+        "XLY": {
+          "name": "경기소비재",
+          "group": "etf",
+          "path": {
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-07T21:00:00Z",
+            "last_value": 117.33
+          }
+        },
+        "XLP": {
+          "name": "필수소비재",
+          "group": "etf",
+          "path": {
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-07T21:00:00Z",
+            "last_value": 92.45
+          }
+        },
+        "XLE": {
+          "name": "에너지",
+          "group": "etf",
+          "path": {
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-07T21:00:00Z",
+            "last_value": 62.49
+          }
+        },
+        "MAGS": {
+          "name": "M7(빅테크)",
+          "group": "etf",
+          "path": {
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-07T21:00:00Z",
+            "last_value": 64.5
+          }
+        },
+        "QTUP": {
+          "name": "양자컴퓨팅",
+          "group": "etf",
+          "path": {
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-07T21:00:00Z",
+            "last_value": 11.18
+          }
+        },
+        "WARP": {
+          "name": "우주산업",
+          "group": "etf",
+          "path": {
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-07T21:00:00Z",
+            "last_value": 17.17
+          }
+        },
+        "JOUL": {
+          "name": "전력인프라",
+          "group": "etf",
+          "path": {
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-07T20:04:44Z",
+            "last_value": 18.8101
+          }
+        },
+        "LYTE": {
+          "name": "AI 광통신·포토닉스",
+          "group": "etf",
+          "path": {
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-07T21:00:00Z",
+            "last_value": 14.62
+          }
+        },
+        "NLR": {
+          "name": "원전·SMR 밸류체인",
+          "group": "etf",
+          "path": {
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-07T21:00:00Z",
+            "last_value": 81.02
+          }
+        },
+        "XBI": {
+          "name": "바이오테크",
+          "group": "etf",
+          "path": {
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-07T21:00:00Z",
+            "last_value": 161.6
+          }
+        },
+        "HUMN": {
+          "name": "휴머노이드",
+          "group": "etf",
+          "path": {
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-07T21:00:00Z",
+            "last_value": 26.0
+          }
+        },
+        "COPX": {
+          "name": "구리광산",
+          "group": "etf",
+          "path": {
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-07T21:00:00Z",
+            "last_value": 63.01
+          }
+        },
+        "CIBR": {
+          "name": "사이버보안",
+          "group": "etf",
+          "path": {
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-07T21:00:01Z",
+            "last_value": 107.64
+          }
+        }
+      }
+    },
+    {
+      "report": "morning",
+      "report_time_kst": "07:00",
+      "window_start": "2026-12-08T09:30:00Z",
+      "window_end": "2026-12-08T21:30:00Z",
+      "cutoff_reached_at_collection": false,
+      "last_collection_before_cutoff": "20261208T100521Z-gh48036016645-1",
+      "last_collection_before_cutoff_gap_minutes": 684.6,
+      "note": "cutoff not yet reached; data ends at latest collection, no interpolation",
+      "instruments": {
+        "^KS11": {
+          "name": "KOSPI",
+          "group": "korea",
+          "path": {
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-08T06:30:40Z",
+            "last_value": 5328.41
+          }
+        },
+        "^KQ11": {
+          "name": "KOSDAQ",
+          "group": "korea",
+          "path": {
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-08T06:32:40Z",
+            "last_value": 729.53
+          }
+        },
+        "^GSPC": {
+          "name": "S&P 500",
+          "group": "us_index",
+          "path": {
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-07T21:37:39Z",
+            "last_value": 7222.54
+          }
+        },
+        "^NDX": {
+          "name": "Nasdaq 100",
+          "group": "us_index",
+          "path": {
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-07T22:15:59Z",
+            "last_value": 26454.184
+          }
+        },
+        "^SOX": {
+          "name": "PHLX Semiconductor Index",
+          "group": "us_index",
+          "path": {
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-07T22:15:59Z",
+            "last_value": 8991.846
+          }
+        },
+        "^RUT": {
+          "name": "Russell 2000",
+          "group": "us_index",
+          "path": {
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-07T21:30:07Z",
+            "last_value": 2725.256
+          }
+        },
+        "^IXIC": {
+          "name": "Nasdaq Composite",
+          "group": "us_index",
+          "path": {
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-07T22:15:59Z",
+            "last_value": 23826.035
+          }
+        },
+        "^N225": {
+          "name": "Nikkei 225",
+          "group": "asia",
+          "path": {
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-08T06:45:03Z",
+            "last_value": 60012.33
+          }
+        },
+        "^HSI": {
+          "name": "Hang Seng",
+          "group": "asia",
+          "path": {
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-08T08:08:34Z",
+            "last_value": 22552.78
+          }
+        },
+        "HSTECH.HK": {
+          "name": "Hang Seng TECH",
+          "group": "asia",
+          "path": {
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-08T08:08:34Z",
+            "last_value": 3548.75
+          }
+        },
+        "000300.SS": {
+          "name": "CSI 300",
+          "group": "asia",
+          "path": {
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-08T07:00:24Z",
+            "last_value": 4013.843
+          }
+        },
+        "000001.SS": {
+          "name": "Shanghai Composite",
+          "group": "asia",
+          "path": {
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-08T07:00:24Z",
+            "last_value": 3639.595
+          }
+        },
+        "399001.SZ": {
+          "name": "Shenzhen Component",
+          "group": "asia",
+          "path": {
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-08T08:29:31Z",
+            "last_value": 10768.176
+          }
+        },
+        "1306.T": {
+          "name": "TOPIX ETF proxy (not spot index)",
+          "group": "asia",
+          "path": {
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-08T06:30:00Z",
+            "last_value": 409.6
+          }
+        },
+        "^IRX": {
+          "name": "US 13-week Treasury yield (Yahoo proxy)",
+          "group": "rates",
+          "path": {
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-07T19:59:52Z",
+            "last_value": 4.232
+          }
+        },
+        "^FVX": {
+          "name": "US 5-year Treasury yield (Yahoo proxy)",
+          "group": "rates",
+          "path": {
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-07T19:59:52Z",
+            "last_value": 4.837
+          }
+        },
+        "^TNX": {
+          "name": "US 10-year Treasury yield (Yahoo proxy)",
+          "group": "rates",
+          "path": {
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-07T19:59:52Z",
+            "last_value": 5.004
+          }
+        },
+        "^TYX": {
+          "name": "US 30-year Treasury yield (Yahoo proxy)",
+          "group": "rates",
+          "path": {
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-07T19:59:52Z",
+            "last_value": 5.366
+          }
+        },
+        "KRW=X": {
+          "name": "USD/KRW",
+          "group": "fx",
+          "path": {
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-08T09:05:38Z",
+            "last_value": 1319.88
+          }
+        },
+        "JPY=X": {
+          "name": "USD/JPY",
+          "group": "fx",
+          "path": {
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-08T09:05:39Z",
+            "last_value": 160.597
+          }
+        },
+        "CNY=X": {
+          "name": "USD/CNY",
+          "group": "fx",
+          "path": {
+            "path_available": true,
+            "reason": null,
+            "n_quotes_in_window": 1,
+            "start_value": 6.6737,
+            "start_as_of": "2026-12-08T09:05:19Z",
+            "start_is_pre_window_baseline": true,
+            "end_value": 6.6614,
+            "end_as_of": "2026-12-08T10:04:27Z",
+            "span_minutes": 59.1,
+            "change_pct": -0.1843,
+            "sampled_high": 6.6737,
+            "sampled_low": 6.6614
+          }
+        },
+        "EURUSD=X": {
+          "name": "EUR/USD",
+          "group": "fx",
+          "path": {
+            "path_available": true,
+            "reason": null,
+            "n_quotes_in_window": 1,
+            "start_value": 1.0857,
+            "start_as_of": "2026-12-08T09:05:08Z",
+            "start_is_pre_window_baseline": true,
+            "end_value": 1.0854,
+            "end_as_of": "2026-12-08T10:05:09Z",
+            "span_minutes": 60.0,
+            "change_pct": -0.0276,
+            "sampled_high": 1.0857,
+            "sampled_low": 1.0854
+          }
+        },
+        "JPYKRW=X": {
+          "name": "JPY/KRW",
+          "group": "fx",
+          "path": {
+            "path_available": true,
+            "reason": null,
+            "n_quotes_in_window": 1,
+            "start_value": 8.199,
+            "start_as_of": "2026-12-08T09:03:08Z",
+            "start_is_pre_window_baseline": true,
+            "end_value": 8.203,
+            "end_as_of": "2026-12-08T10:03:09Z",
+            "span_minutes": 60.0,
+            "change_pct": 0.0488,
+            "sampled_high": 8.203,
+            "sampled_low": 8.199
+          }
+        },
+        "NQ=F": {
+          "name": "E-mini Nasdaq 100 futures",
+          "group": "futures",
+          "path": {
+            "path_available": true,
+            "reason": null,
+            "n_quotes_in_window": 1,
+            "start_value": 26684.5,
+            "start_as_of": "2026-12-08T08:55:42Z",
+            "start_is_pre_window_baseline": true,
+            "end_value": 26643.0,
+            "end_as_of": "2026-12-08T09:55:41Z",
+            "span_minutes": 60.0,
+            "change_pct": -0.1555,
+            "sampled_high": 26684.5,
+            "sampled_low": 26643.0
+          }
+        },
+        "ES=F": {
+          "name": "E-mini S&P 500 futures",
+          "group": "futures",
+          "path": {
+            "path_available": true,
+            "reason": null,
+            "n_quotes_in_window": 1,
+            "start_value": 7266.0,
+            "start_as_of": "2026-12-08T08:55:43Z",
+            "start_is_pre_window_baseline": true,
+            "end_value": 7259.5,
+            "end_as_of": "2026-12-08T09:55:40Z",
+            "span_minutes": 60.0,
+            "change_pct": -0.0895,
+            "sampled_high": 7266.0,
+            "sampled_low": 7259.5
+          }
+        },
+        "CL=F": {
+          "name": "WTI crude oil futures",
+          "group": "commodities",
+          "path": {
+            "path_available": true,
+            "reason": null,
+            "n_quotes_in_window": 1,
+            "start_value": 81.91,
+            "start_as_of": "2026-12-08T08:55:38Z",
+            "start_is_pre_window_baseline": true,
+            "end_value": 81.88,
+            "end_as_of": "2026-12-08T09:55:24Z",
+            "span_minutes": 59.8,
+            "change_pct": -0.0366,
+            "sampled_high": 81.91,
+            "sampled_low": 81.88
+          }
+        },
+        "GC=F": {
+          "name": "Gold futures",
+          "group": "commodities",
+          "path": {
+            "path_available": true,
+            "reason": null,
+            "n_quotes_in_window": 1,
+            "start_value": 3798.9,
+            "start_as_of": "2026-12-08T08:55:40Z",
+            "start_is_pre_window_baseline": true,
+            "end_value": 3805.0,
+            "end_as_of": "2026-12-08T09:55:32Z",
+            "span_minutes": 59.9,
+            "change_pct": 0.1606,
+            "sampled_high": 3805.0,
+            "sampled_low": 3798.9
+          }
+        },
+        "HG=F": {
+          "name": "Copper futures",
+          "group": "commodities",
+          "path": {
+            "path_available": true,
+            "reason": null,
+            "n_quotes_in_window": 1,
+            "start_value": 5.6255,
+            "start_as_of": "2026-12-08T08:55:42Z",
+            "start_is_pre_window_baseline": true,
+            "end_value": 5.6255,
+            "end_as_of": "2026-12-08T09:55:31Z",
+            "span_minutes": 59.8,
+            "change_pct": 0.0,
+            "sampled_high": 5.6255,
+            "sampled_low": 5.6255
+          }
+        },
+        "NG=F": {
+          "name": "Natural gas futures",
+          "group": "commodities",
+          "path": {
+            "path_available": true,
+            "reason": null,
+            "n_quotes_in_window": 1,
+            "start_value": 3.608,
+            "start_as_of": "2026-12-08T08:55:40Z",
+            "start_is_pre_window_baseline": true,
+            "end_value": 3.611,
+            "end_as_of": "2026-12-08T09:55:40Z",
+            "span_minutes": 60.0,
+            "change_pct": 0.0831,
+            "sampled_high": 3.611,
+            "sampled_low": 3.608
+          }
+        },
+        "^VIX": {
+          "name": "CBOE VIX",
+          "group": "volatility",
+          "path": {
+            "path_available": true,
+            "reason": null,
+            "n_quotes_in_window": 1,
+            "start_value": 22.27,
+            "start_as_of": "2026-12-08T08:50:46Z",
+            "start_is_pre_window_baseline": true,
+            "end_value": 22.07,
+            "end_as_of": "2026-12-08T09:50:31Z",
+            "span_minutes": 59.8,
+            "change_pct": -0.8981,
+            "sampled_high": 22.27,
+            "sampled_low": 22.07
           }
         },
         "EWY": {
