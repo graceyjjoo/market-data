@@ -1,9 +1,9 @@
 {
   "schema_id": "market-yahoo-monitoring-v1",
-  "source_run_id": "20261212T032017Z-gh48924489934-1",
-  "reference_time": "2026-12-12T03:20:17Z",
-  "window_start": "2026-12-12T01:50:17Z",
-  "window_end": "2026-12-12T03:20:17Z",
+  "source_run_id": "20261212T040519Z-gh48928731276-1",
+  "reference_time": "2026-12-12T04:05:19Z",
+  "window_start": "2026-12-12T02:35:19Z",
+  "window_end": "2026-12-12T04:05:19Z",
   "window_basis": "source as_of (not capture time)",
   "rule": "path_available=false means no measurable path; do NOT read it as 0% change",
   "instruments": {
@@ -356,16 +356,18 @@
       "unit": "KRW_per_USD",
       "series_id": "YAHOO:chart:KRW=X:fx:KRW_per_USD:regularMarketPrice",
       "snapshot": {
-        "value": 1324.97,
-        "as_of": "2026-12-11T22:21:25Z",
-        "day_change_pct": -0.396169,
+        "value": 1323.7,
+        "as_of": "2026-12-12T03:30:51Z",
+        "day_change_pct": -0.491641,
         "previous_close": 1330.24,
         "currency": "KRW"
       },
       "path": {
         "path_available": false,
-        "reason": "no_new_recent_path_quotes",
-        "n_quotes_in_window": 0
+        "reason": "single_quote_only",
+        "n_quotes_in_window": 1,
+        "last_as_of": "2026-12-12T03:30:51Z",
+        "last_value": 1323.7
       }
     },
     "JPY=X": {
@@ -394,9 +396,9 @@
       "unit": "CNY_per_USD",
       "series_id": "YAHOO:chart:CNY=X:fx:CNY_per_USD:regularMarketPrice",
       "snapshot": {
-        "value": 6.6723,
-        "as_of": "2026-12-12T02:32:53Z",
-        "day_change_pct": -0.07937,
+        "value": 6.6762,
+        "as_of": "2026-12-12T03:30:51Z",
+        "day_change_pct": -0.020966,
         "previous_close": 6.6776,
         "currency": "CNY"
       },
@@ -404,8 +406,8 @@
         "path_available": false,
         "reason": "single_quote_only",
         "n_quotes_in_window": 1,
-        "last_as_of": "2026-12-12T02:32:53Z",
-        "last_value": 6.6723
+        "last_as_of": "2026-12-12T03:30:51Z",
+        "last_value": 6.6762
       }
     },
     "EURUSD=X": {
