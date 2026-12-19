@@ -1,9 +1,9 @@
 {
   "schema_id": "market-yahoo-monitoring-v1",
-  "source_run_id": "20261219T150525Z-gh50502610731-1",
-  "reference_time": "2026-12-19T15:05:25Z",
-  "window_start": "2026-12-19T13:35:25Z",
-  "window_end": "2026-12-19T15:05:25Z",
+  "source_run_id": "20261219T160528Z-gh50508747562-1",
+  "reference_time": "2026-12-19T16:05:28Z",
+  "window_start": "2026-12-19T14:35:28Z",
+  "window_end": "2026-12-19T16:05:28Z",
   "window_basis": "source as_of (not capture time)",
   "rule": "path_available=false means no measurable path; do NOT read it as 0% change",
   "instruments": {
@@ -394,16 +394,18 @@
       "unit": "CNY_per_USD",
       "series_id": "YAHOO:chart:CNY=X:fx:CNY_per_USD:regularMarketPrice",
       "snapshot": {
-        "value": 6.7034,
-        "as_of": "2026-12-19T03:30:55Z",
-        "day_change_pct": 0.088093,
+        "value": 6.695,
+        "as_of": "2026-12-19T16:04:24Z",
+        "day_change_pct": -0.037327,
         "previous_close": 6.6975,
         "currency": "CNY"
       },
       "path": {
         "path_available": false,
-        "reason": "no_new_recent_path_quotes",
-        "n_quotes_in_window": 0
+        "reason": "single_quote_only",
+        "n_quotes_in_window": 1,
+        "last_as_of": "2026-12-19T16:04:24Z",
+        "last_value": 6.695
       }
     },
     "EURUSD=X": {
