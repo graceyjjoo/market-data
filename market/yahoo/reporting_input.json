@@ -1,7 +1,7 @@
 {
   "schema_id": "market-yahoo-reporting-v1",
-  "source_run_id": "20261220T230535Z-gh50692440542-1",
-  "reference_time": "2026-12-20T23:05:35Z",
+  "source_run_id": "20261220T234816Z-gh50696773897-1",
+  "reference_time": "2026-12-20T23:48:16Z",
   "window_basis": "source as_of; change = last quote <= window_end vs last quote <= window_start (baseline, up to 4 days back)",
   "windows": [
     {
@@ -564,8 +564,8 @@
       "window_start": "2026-12-20T21:30:00Z",
       "window_end": "2026-12-21T09:30:00Z",
       "cutoff_reached_at_collection": false,
-      "last_collection_before_cutoff": "20261220T230535Z-gh50692440542-1",
-      "last_collection_before_cutoff_gap_minutes": 624.4,
+      "last_collection_before_cutoff": "20261220T234816Z-gh50696773897-1",
+      "last_collection_before_cutoff_gap_minutes": 581.7,
       "note": "cutoff not yet reached; data ends at latest collection, no interpolation",
       "instruments": {
         "^KS11": {
@@ -770,11 +770,18 @@
           "name": "USD/KRW",
           "group": "fx",
           "path": {
-            "path_available": false,
-            "reason": "no_new_recent_path_quotes",
-            "n_quotes_in_window": 0,
-            "last_as_of": "2026-12-20T17:45:39Z",
-            "last_value": 1344.36
+            "path_available": true,
+            "reason": null,
+            "n_quotes_in_window": 1,
+            "start_value": 1344.36,
+            "start_as_of": "2026-12-20T17:45:39Z",
+            "start_is_pre_window_baseline": true,
+            "end_value": 1342.22,
+            "end_as_of": "2026-12-20T23:05:45Z",
+            "span_minutes": 320.1,
+            "change_pct": -0.1592,
+            "sampled_high": 1344.36,
+            "sampled_low": 1342.22
           }
         },
         "JPY=X": {
@@ -783,14 +790,14 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 2,
+            "n_quotes_in_window": 3,
             "start_value": 161.779,
             "start_as_of": "2026-12-18T21:59:45Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 161.693,
-            "end_as_of": "2026-12-20T22:19:06Z",
-            "span_minutes": 2899.3,
-            "change_pct": -0.0532,
+            "end_value": 161.691,
+            "end_as_of": "2026-12-20T23:05:54Z",
+            "span_minutes": 2946.2,
+            "change_pct": -0.0544,
             "sampled_high": 161.779,
             "sampled_low": 161.514
           }
@@ -819,15 +826,15 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 3,
+            "n_quotes_in_window": 4,
             "start_value": 1.0669,
             "start_as_of": "2026-12-19T05:35:08Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 1.0676,
-            "end_as_of": "2026-12-20T23:05:09Z",
-            "span_minutes": 2490.0,
-            "change_pct": 0.0656,
-            "sampled_high": 1.068,
+            "end_value": 1.0681,
+            "end_as_of": "2026-12-20T23:48:10Z",
+            "span_minutes": 2533.0,
+            "change_pct": 0.1125,
+            "sampled_high": 1.0681,
             "sampled_low": 1.0669
           }
         },
@@ -837,14 +844,14 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 1,
+            "n_quotes_in_window": 2,
             "start_value": 8.285,
             "start_as_of": "2026-12-18T22:28:11Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 8.279,
-            "end_as_of": "2026-12-20T23:03:09Z",
-            "span_minutes": 2915.0,
-            "change_pct": -0.0724,
+            "end_value": 8.281,
+            "end_as_of": "2026-12-20T23:48:10Z",
+            "span_minutes": 2960.0,
+            "change_pct": -0.0483,
             "sampled_high": 8.285,
             "sampled_low": 8.279
           }
@@ -853,66 +860,108 @@
           "name": "E-mini Nasdaq 100 futures",
           "group": "futures",
           "path": {
-            "path_available": false,
-            "reason": "no_new_recent_path_quotes",
-            "n_quotes_in_window": 0,
-            "last_as_of": "2026-12-18T21:59:59Z",
-            "last_value": 28118.25
+            "path_available": true,
+            "reason": null,
+            "n_quotes_in_window": 1,
+            "start_value": 28118.25,
+            "start_as_of": "2026-12-18T21:59:59Z",
+            "start_is_pre_window_baseline": true,
+            "end_value": 28174.0,
+            "end_as_of": "2026-12-20T23:38:18Z",
+            "span_minutes": 2978.3,
+            "change_pct": 0.1983,
+            "sampled_high": 28174.0,
+            "sampled_low": 28118.25
           }
         },
         "ES=F": {
           "name": "E-mini S&P 500 futures",
           "group": "futures",
           "path": {
-            "path_available": false,
-            "reason": "no_new_recent_path_quotes",
-            "n_quotes_in_window": 0,
-            "last_as_of": "2026-12-18T21:59:59Z",
-            "last_value": 7372.0
+            "path_available": true,
+            "reason": null,
+            "n_quotes_in_window": 1,
+            "start_value": 7372.0,
+            "start_as_of": "2026-12-18T21:59:59Z",
+            "start_is_pre_window_baseline": true,
+            "end_value": 7380.75,
+            "end_as_of": "2026-12-20T23:38:16Z",
+            "span_minutes": 2978.3,
+            "change_pct": 0.1187,
+            "sampled_high": 7380.75,
+            "sampled_low": 7372.0
           }
         },
         "CL=F": {
           "name": "WTI crude oil futures",
           "group": "commodities",
           "path": {
-            "path_available": false,
-            "reason": "no_new_recent_path_quotes",
-            "n_quotes_in_window": 0,
-            "last_as_of": "2026-12-18T21:59:53Z",
-            "last_value": 80.69
+            "path_available": true,
+            "reason": null,
+            "n_quotes_in_window": 1,
+            "start_value": 80.69,
+            "start_as_of": "2026-12-18T21:59:53Z",
+            "start_is_pre_window_baseline": true,
+            "end_value": 81.11,
+            "end_as_of": "2026-12-20T23:38:16Z",
+            "span_minutes": 2978.4,
+            "change_pct": 0.5205,
+            "sampled_high": 81.11,
+            "sampled_low": 80.69
           }
         },
         "GC=F": {
           "name": "Gold futures",
           "group": "commodities",
           "path": {
-            "path_available": false,
-            "reason": "no_new_recent_path_quotes",
-            "n_quotes_in_window": 0,
-            "last_as_of": "2026-12-18T21:59:56Z",
-            "last_value": 3677.9
+            "path_available": true,
+            "reason": null,
+            "n_quotes_in_window": 1,
+            "start_value": 3677.9,
+            "start_as_of": "2026-12-18T21:59:56Z",
+            "start_is_pre_window_baseline": true,
+            "end_value": 3685.3,
+            "end_as_of": "2026-12-20T23:38:10Z",
+            "span_minutes": 2978.2,
+            "change_pct": 0.2012,
+            "sampled_high": 3685.3,
+            "sampled_low": 3677.9
           }
         },
         "HG=F": {
           "name": "Copper futures",
           "group": "commodities",
           "path": {
-            "path_available": false,
-            "reason": "no_new_recent_path_quotes",
-            "n_quotes_in_window": 0,
-            "last_as_of": "2026-12-18T21:59:45Z",
-            "last_value": 5.45
+            "path_available": true,
+            "reason": null,
+            "n_quotes_in_window": 1,
+            "start_value": 5.45,
+            "start_as_of": "2026-12-18T21:59:45Z",
+            "start_is_pre_window_baseline": true,
+            "end_value": 5.484,
+            "end_as_of": "2026-12-20T23:38:02Z",
+            "span_minutes": 2978.3,
+            "change_pct": 0.6239,
+            "sampled_high": 5.484,
+            "sampled_low": 5.45
           }
         },
         "NG=F": {
           "name": "Natural gas futures",
           "group": "commodities",
           "path": {
-            "path_available": false,
-            "reason": "no_new_recent_path_quotes",
-            "n_quotes_in_window": 0,
-            "last_as_of": "2026-12-18T21:59:59Z",
-            "last_value": 3.571
+            "path_available": true,
+            "reason": null,
+            "n_quotes_in_window": 1,
+            "start_value": 3.571,
+            "start_as_of": "2026-12-18T21:59:59Z",
+            "start_is_pre_window_baseline": true,
+            "end_value": 3.516,
+            "end_as_of": "2026-12-20T23:38:21Z",
+            "span_minutes": 2978.4,
+            "change_pct": -1.5402,
+            "sampled_high": 3.571,
+            "sampled_low": 3.516
           }
         },
         "^VIX": {
