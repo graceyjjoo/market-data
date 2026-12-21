@@ -1,7 +1,7 @@
 {
   "schema_id": "market-yahoo-reporting-v1",
-  "source_run_id": "20261221T140526Z-gh50817870412-1",
-  "reference_time": "2026-12-21T14:05:26Z",
+  "source_run_id": "20261221T150538Z-gh50829540015-1",
+  "reference_time": "2026-12-21T15:05:38Z",
   "window_basis": "source as_of; change = last quote <= window_end vs last quote <= window_start (baseline, up to 4 days back)",
   "windows": [
     {
@@ -697,8 +697,8 @@
       "window_start": "2026-12-21T09:30:00Z",
       "window_end": "2026-12-21T21:30:00Z",
       "cutoff_reached_at_collection": false,
-      "last_collection_before_cutoff": "20261221T140526Z-gh50817870412-1",
-      "last_collection_before_cutoff_gap_minutes": 444.6,
+      "last_collection_before_cutoff": "20261221T150538Z-gh50829540015-1",
+      "last_collection_before_cutoff_gap_minutes": 384.4,
       "note": "cutoff not yet reached; data ends at latest collection, no interpolation",
       "instruments": {
         "^KS11": {
@@ -741,22 +741,36 @@
           "name": "S&P 500",
           "group": "us_index",
           "path": {
-            "path_available": false,
-            "reason": "no_new_recent_path_quotes",
-            "n_quotes_in_window": 0,
-            "last_as_of": "2026-12-18T21:40:32Z",
-            "last_value": 7301.33
+            "path_available": true,
+            "reason": null,
+            "n_quotes_in_window": 1,
+            "start_value": 7301.33,
+            "start_as_of": "2026-12-18T21:40:32Z",
+            "start_is_pre_window_baseline": true,
+            "end_value": 7324.95,
+            "end_as_of": "2026-12-21T15:05:31Z",
+            "span_minutes": 3925.0,
+            "change_pct": 0.3235,
+            "sampled_high": 7324.95,
+            "sampled_low": 7301.33
           }
         },
         "^NDX": {
           "name": "Nasdaq 100",
           "group": "us_index",
           "path": {
-            "path_available": false,
-            "reason": "no_new_recent_path_quotes",
-            "n_quotes_in_window": 0,
-            "last_as_of": "2026-12-18T22:15:59Z",
-            "last_value": 27826.762
+            "path_available": true,
+            "reason": null,
+            "n_quotes_in_window": 1,
+            "start_value": 27826.762,
+            "start_as_of": "2026-12-18T22:15:59Z",
+            "start_is_pre_window_baseline": true,
+            "end_value": 27718.129,
+            "end_as_of": "2026-12-21T15:05:34Z",
+            "span_minutes": 3889.6,
+            "change_pct": -0.3904,
+            "sampled_high": 27826.762,
+            "sampled_low": 27718.129
           }
         },
         "^SOX": {
@@ -774,11 +788,18 @@
           "name": "Russell 2000",
           "group": "us_index",
           "path": {
-            "path_available": false,
-            "reason": "no_new_recent_path_quotes",
-            "n_quotes_in_window": 0,
-            "last_as_of": "2026-12-18T21:32:01Z",
-            "last_value": 2687.168
+            "path_available": true,
+            "reason": null,
+            "n_quotes_in_window": 1,
+            "start_value": 2687.168,
+            "start_as_of": "2026-12-18T21:32:01Z",
+            "start_is_pre_window_baseline": true,
+            "end_value": 2695.5325,
+            "end_as_of": "2026-12-21T14:50:40Z",
+            "span_minutes": 3918.7,
+            "change_pct": 0.3113,
+            "sampled_high": 2695.5325,
+            "sampled_low": 2687.168
           }
         },
         "^IXIC": {
@@ -875,15 +896,15 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 1,
+            "n_quotes_in_window": 2,
             "start_value": 4.29,
             "start_as_of": "2026-12-18T19:59:54Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 4.295,
-            "end_as_of": "2026-12-21T13:50:32Z",
-            "span_minutes": 3950.6,
-            "change_pct": 0.1166,
-            "sampled_high": 4.295,
+            "end_value": 4.305,
+            "end_as_of": "2026-12-21T14:50:42Z",
+            "span_minutes": 4010.8,
+            "change_pct": 0.3497,
+            "sampled_high": 4.305,
             "sampled_low": 4.29
           }
         },
@@ -893,15 +914,15 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 1,
+            "n_quotes_in_window": 2,
             "start_value": 4.818,
             "start_as_of": "2026-12-18T19:59:54Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 4.842,
-            "end_as_of": "2026-12-21T13:50:32Z",
-            "span_minutes": 3950.6,
-            "change_pct": 0.4981,
-            "sampled_high": 4.842,
+            "end_value": 4.853,
+            "end_as_of": "2026-12-21T14:50:42Z",
+            "span_minutes": 4010.8,
+            "change_pct": 0.7264,
+            "sampled_high": 4.853,
             "sampled_low": 4.818
           }
         },
@@ -911,15 +932,15 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 1,
+            "n_quotes_in_window": 2,
             "start_value": 4.979,
             "start_as_of": "2026-12-18T19:59:54Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 5.003,
-            "end_as_of": "2026-12-21T13:50:32Z",
-            "span_minutes": 3950.6,
-            "change_pct": 0.482,
-            "sampled_high": 5.003,
+            "end_value": 5.013,
+            "end_as_of": "2026-12-21T14:50:42Z",
+            "span_minutes": 4010.8,
+            "change_pct": 0.6829,
+            "sampled_high": 5.013,
             "sampled_low": 4.979
           }
         },
@@ -929,15 +950,15 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 1,
+            "n_quotes_in_window": 2,
             "start_value": 5.372,
             "start_as_of": "2026-12-18T19:59:54Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 5.395,
-            "end_as_of": "2026-12-21T13:50:32Z",
-            "span_minutes": 3950.6,
-            "change_pct": 0.4281,
-            "sampled_high": 5.395,
+            "end_value": 5.404,
+            "end_as_of": "2026-12-21T14:50:52Z",
+            "span_minutes": 4011.0,
+            "change_pct": 0.5957,
+            "sampled_high": 5.404,
             "sampled_low": 5.372
           }
         },
@@ -947,14 +968,14 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 4,
+            "n_quotes_in_window": 5,
             "start_value": 1334.67,
             "start_as_of": "2026-12-21T09:05:49Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 1333.53,
-            "end_as_of": "2026-12-21T13:05:36Z",
-            "span_minutes": 239.8,
-            "change_pct": -0.0854,
+            "end_value": 1334.23,
+            "end_as_of": "2026-12-21T14:05:35Z",
+            "span_minutes": 299.8,
+            "change_pct": -0.033,
             "sampled_high": 1334.67,
             "sampled_low": 1332.58
           }
@@ -965,15 +986,15 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 4,
+            "n_quotes_in_window": 5,
             "start_value": 161.605,
             "start_as_of": "2026-12-21T09:05:56Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 161.608,
-            "end_as_of": "2026-12-21T13:05:38Z",
-            "span_minutes": 239.7,
-            "change_pct": 0.0019,
-            "sampled_high": 161.608,
+            "end_value": 161.71,
+            "end_as_of": "2026-12-21T14:05:44Z",
+            "span_minutes": 299.8,
+            "change_pct": 0.065,
+            "sampled_high": 161.71,
             "sampled_low": 161.498
           }
         },
@@ -983,14 +1004,14 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 5,
+            "n_quotes_in_window": 6,
             "start_value": 6.7055,
             "start_as_of": "2026-12-21T09:05:53Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 6.6937,
-            "end_as_of": "2026-12-21T14:04:52Z",
-            "span_minutes": 299.0,
-            "change_pct": -0.176,
+            "end_value": 6.6943,
+            "end_as_of": "2026-12-21T15:04:29Z",
+            "span_minutes": 358.6,
+            "change_pct": -0.167,
             "sampled_high": 6.7055,
             "sampled_low": 6.6927
           }
@@ -1001,14 +1022,14 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 5,
+            "n_quotes_in_window": 6,
             "start_value": 1.0692,
             "start_as_of": "2026-12-21T09:05:11Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 1.0718,
-            "end_as_of": "2026-12-21T14:05:07Z",
-            "span_minutes": 299.9,
-            "change_pct": 0.2432,
+            "end_value": 1.0714,
+            "end_as_of": "2026-12-21T15:05:09Z",
+            "span_minutes": 360.0,
+            "change_pct": 0.2058,
             "sampled_high": 1.0718,
             "sampled_low": 1.0692
           }
@@ -1019,14 +1040,14 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 5,
+            "n_quotes_in_window": 6,
             "start_value": 8.237,
             "start_as_of": "2026-12-21T09:03:11Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 8.229,
-            "end_as_of": "2026-12-21T14:03:07Z",
-            "span_minutes": 299.9,
-            "change_pct": -0.0971,
+            "end_value": 8.231,
+            "end_as_of": "2026-12-21T15:03:09Z",
+            "span_minutes": 360.0,
+            "change_pct": -0.0728,
             "sampled_high": 8.237,
             "sampled_low": 8.227
           }
@@ -1037,16 +1058,16 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 5,
+            "n_quotes_in_window": 6,
             "start_value": 28277.5,
             "start_as_of": "2026-12-21T08:56:00Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 28206.5,
-            "end_as_of": "2026-12-21T13:55:43Z",
-            "span_minutes": 299.7,
-            "change_pct": -0.2511,
+            "end_value": 28056.0,
+            "end_as_of": "2026-12-21T14:55:57Z",
+            "span_minutes": 359.9,
+            "change_pct": -0.7833,
             "sampled_high": 28316.5,
-            "sampled_low": 28206.5
+            "sampled_low": 28056.0
           }
         },
         "ES=F": {
@@ -1055,14 +1076,14 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 5,
+            "n_quotes_in_window": 6,
             "start_value": 7397.0,
             "start_as_of": "2026-12-21T08:56:02Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 7408.0,
-            "end_as_of": "2026-12-21T13:55:47Z",
-            "span_minutes": 299.8,
-            "change_pct": 0.1487,
+            "end_value": 7400.0,
+            "end_as_of": "2026-12-21T14:55:57Z",
+            "span_minutes": 359.9,
+            "change_pct": 0.0406,
             "sampled_high": 7413.0,
             "sampled_low": 7397.0
           }
@@ -1073,14 +1094,14 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 5,
+            "n_quotes_in_window": 6,
             "start_value": 80.4,
             "start_as_of": "2026-12-21T08:56:00Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 81.74,
-            "end_as_of": "2026-12-21T13:55:49Z",
-            "span_minutes": 299.8,
-            "change_pct": 1.6667,
+            "end_value": 81.61,
+            "end_as_of": "2026-12-21T14:55:59Z",
+            "span_minutes": 360.0,
+            "change_pct": 1.505,
             "sampled_high": 81.74,
             "sampled_low": 80.4
           }
@@ -1091,16 +1112,16 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 5,
+            "n_quotes_in_window": 6,
             "start_value": 3661.7,
             "start_as_of": "2026-12-21T08:56:02Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 3645.4,
-            "end_as_of": "2026-12-21T13:55:47Z",
-            "span_minutes": 299.8,
-            "change_pct": -0.4451,
+            "end_value": 3643.0,
+            "end_as_of": "2026-12-21T14:55:58Z",
+            "span_minutes": 359.9,
+            "change_pct": -0.5107,
             "sampled_high": 3667.6,
-            "sampled_low": 3645.4
+            "sampled_low": 3643.0
           }
         },
         "HG=F": {
@@ -1109,16 +1130,16 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 5,
+            "n_quotes_in_window": 6,
             "start_value": 5.49,
             "start_as_of": "2026-12-21T08:55:47Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 5.49,
-            "end_as_of": "2026-12-21T13:55:34Z",
-            "span_minutes": 299.8,
-            "change_pct": 0.0,
+            "end_value": 5.482,
+            "end_as_of": "2026-12-21T14:55:58Z",
+            "span_minutes": 360.2,
+            "change_pct": -0.1457,
             "sampled_high": 5.508,
-            "sampled_low": 5.49
+            "sampled_low": 5.482
           }
         },
         "NG=F": {
@@ -1127,14 +1148,14 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 5,
+            "n_quotes_in_window": 6,
             "start_value": 3.503,
             "start_as_of": "2026-12-21T08:55:57Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 3.538,
-            "end_as_of": "2026-12-21T13:55:53Z",
-            "span_minutes": 299.9,
-            "change_pct": 0.9991,
+            "end_value": 3.49,
+            "end_as_of": "2026-12-21T14:56:01Z",
+            "span_minutes": 360.1,
+            "change_pct": -0.3711,
             "sampled_high": 3.538,
             "sampled_low": 3.488
           }
@@ -1145,14 +1166,14 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 5,
+            "n_quotes_in_window": 6,
             "start_value": 17.73,
             "start_as_of": "2026-12-21T08:51:01Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 17.44,
-            "end_as_of": "2026-12-21T13:50:46Z",
-            "span_minutes": 299.8,
-            "change_pct": -1.6356,
+            "end_value": 17.57,
+            "end_as_of": "2026-12-21T14:50:46Z",
+            "span_minutes": 359.8,
+            "change_pct": -0.9024,
             "sampled_high": 17.8,
             "sampled_low": 17.38
           }
@@ -1260,33 +1281,54 @@
           "name": "양자컴퓨팅",
           "group": "etf",
           "path": {
-            "path_available": false,
-            "reason": "no_new_recent_path_quotes",
-            "n_quotes_in_window": 0,
-            "last_as_of": "2026-12-18T21:00:00Z",
-            "last_value": 14.26
+            "path_available": true,
+            "reason": null,
+            "n_quotes_in_window": 1,
+            "start_value": 14.26,
+            "start_as_of": "2026-12-18T21:00:00Z",
+            "start_is_pre_window_baseline": true,
+            "end_value": 13.6,
+            "end_as_of": "2026-12-21T15:04:49Z",
+            "span_minutes": 3964.8,
+            "change_pct": -4.6283,
+            "sampled_high": 14.26,
+            "sampled_low": 13.6
           }
         },
         "WARP": {
           "name": "우주산업",
           "group": "etf",
           "path": {
-            "path_available": false,
-            "reason": "no_new_recent_path_quotes",
-            "n_quotes_in_window": 0,
-            "last_as_of": "2026-12-18T21:00:00Z",
-            "last_value": 18.634
+            "path_available": true,
+            "reason": null,
+            "n_quotes_in_window": 1,
+            "start_value": 18.634,
+            "start_as_of": "2026-12-18T21:00:00Z",
+            "start_is_pre_window_baseline": true,
+            "end_value": 19.16,
+            "end_as_of": "2026-12-21T15:02:10Z",
+            "span_minutes": 3962.2,
+            "change_pct": 2.8228,
+            "sampled_high": 19.16,
+            "sampled_low": 18.634
           }
         },
         "JOUL": {
           "name": "전력인프라",
           "group": "etf",
           "path": {
-            "path_available": false,
-            "reason": "no_new_recent_path_quotes",
-            "n_quotes_in_window": 0,
-            "last_as_of": "2026-12-18T20:55:00Z",
-            "last_value": 20.03
+            "path_available": true,
+            "reason": null,
+            "n_quotes_in_window": 1,
+            "start_value": 20.03,
+            "start_as_of": "2026-12-18T20:55:00Z",
+            "start_is_pre_window_baseline": true,
+            "end_value": 20.03,
+            "end_as_of": "2026-12-21T14:46:05Z",
+            "span_minutes": 3951.1,
+            "change_pct": 0.0,
+            "sampled_high": 20.03,
+            "sampled_low": 20.03
           }
         },
         "LYTE": {
