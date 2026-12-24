@@ -1,11 +1,8 @@
 # 룰루루 digest (AI는 이 파일만 읽는다)
-## US 2026-12-23 종가 · 생성 12/24 06:32 KST (마감 후 배치, 실시간 아님)
-Core 이상없음 13/18 / 단두대: AAPL, MSFT, TSLA, AMD, CRWD / 이탈: 없음
-Watch 단두대: COHR, FN, IONQ, CEG, VST, RKLB
-1) [조짐] RGTI 10.66 (-16.6%) · 50EMA 11.30 이탈 · 거래량 0.6× · Watch
-2) [조짐] IONQ 31.21 (-13.9%) · 50EMA 31.56 이탈 · 거래량 0.6× · Watch
-3) [조짐] RTX 209.39 (+1.9%) · 55일 고점 209.77 돌파 실패 · 거래량 0.6× · Watch
-4) [테마동반] 동반 약세 3/4: IONQ, QUBT, RGTI
+## US 2026-12-22 종가 · 생성 12/24 10:24 KST (마감 후 배치, 실시간 아님)
+Core 이상없음 14/18 / 단두대: MSFT, TSLA, AMD, CRWD / 이탈: 없음
+Watch 단두대: FN, IONQ, RGTI, CEG, VST, WDC
+1) [이탈] COHR 248.63 (-12.6%) · 단두대→이탈 20/50EMA 중첩 248.83 하회 · 거래량 1.6× · Watch
 신용: 미확보(미확보(timeout)) · 개별 채권·CDS: 미확보
 보강: 옵션 미확보(http_403), 공시 ok, 뉴스 ok, 실적 미확보(all_days_failed)
 ## KR 2026-12-21 종가 · 생성 12/24 01:25 KST (마감 후 배치, 실시간 아님)
