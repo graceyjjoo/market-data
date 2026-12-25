@@ -1,17 +1,17 @@
 {
   "schema_id": "market-yahoo-reporting-v1",
-  "source_run_id": "20261225T210530Z-gh51847869766-1",
-  "reference_time": "2026-12-25T21:05:30Z",
+  "source_run_id": "20261225T220527Z-gh51854838911-1",
+  "reference_time": "2026-12-25T22:05:27Z",
   "window_basis": "source as_of; change = last quote <= window_end vs last quote <= window_start (baseline, up to 4 days back)",
   "windows": [
     {
-      "report": "evening",
-      "report_time_kst": "19:00",
-      "window_start": "2026-12-24T21:30:00Z",
-      "window_end": "2026-12-25T09:30:00Z",
+      "report": "morning",
+      "report_time_kst": "07:00",
+      "window_start": "2026-12-25T09:30:00Z",
+      "window_end": "2026-12-25T21:30:00Z",
       "cutoff_reached_at_collection": true,
-      "last_collection_before_cutoff": "20261225T092621Z-gh51762761430-1",
-      "last_collection_before_cutoff_gap_minutes": 3.6,
+      "last_collection_before_cutoff": "20261225T210530Z-gh51847869766-1",
+      "last_collection_before_cutoff_gap_minutes": 24.5,
       "note": null,
       "instruments": {
         "^KS11": {
@@ -95,18 +95,11 @@
           "name": "Nikkei 225",
           "group": "asia",
           "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 9,
-            "start_value": 60615.39,
-            "start_as_of": "2026-12-24T06:45:03Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 60245.04,
-            "end_as_of": "2026-12-25T06:45:03Z",
-            "span_minutes": 1440.0,
-            "change_pct": -0.611,
-            "sampled_high": 60615.39,
-            "sampled_low": 60202.19
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-25T06:45:03Z",
+            "last_value": 60245.04
           }
         },
         "^HSI": {
@@ -135,72 +128,44 @@
           "name": "CSI 300",
           "group": "asia",
           "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 8,
-            "start_value": 3929.497,
-            "start_as_of": "2026-12-24T07:00:29Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 3902.8423,
-            "end_as_of": "2026-12-25T07:00:29Z",
-            "span_minutes": 1440.0,
-            "change_pct": -0.6783,
-            "sampled_high": 3933.0469,
-            "sampled_low": 3901.5347
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-25T07:00:29Z",
+            "last_value": 3902.8423
           }
         },
         "000001.SS": {
           "name": "Shanghai Composite",
           "group": "asia",
           "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 8,
-            "start_value": 3583.724,
-            "start_as_of": "2026-12-24T07:00:29Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 3557.737,
-            "end_as_of": "2026-12-25T07:00:19Z",
-            "span_minutes": 1439.8,
-            "change_pct": -0.7251,
-            "sampled_high": 3592.304,
-            "sampled_low": 3556.666
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-25T07:00:19Z",
+            "last_value": 3557.737
           }
         },
         "399001.SZ": {
           "name": "Shenzhen Component",
           "group": "asia",
           "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 10,
-            "start_value": 10478.057,
-            "start_as_of": "2026-12-24T08:29:04Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 10310.053,
-            "end_as_of": "2026-12-25T08:29:37Z",
-            "span_minutes": 1440.5,
-            "change_pct": -1.6034,
-            "sampled_high": 10481.564,
-            "sampled_low": 10310.053
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-25T08:29:37Z",
+            "last_value": 10310.053
           }
         },
         "1306.T": {
           "name": "TOPIX ETF proxy (not spot index)",
           "group": "asia",
           "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 9,
-            "start_value": 412.9,
-            "start_as_of": "2026-12-24T06:30:00Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 411.2,
-            "end_as_of": "2026-12-25T06:30:00Z",
-            "span_minutes": 1440.0,
-            "change_pct": -0.4117,
-            "sampled_high": 412.9,
-            "sampled_low": 411.1
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-25T06:30:00Z",
+            "last_value": 411.2
           }
         },
         "^IRX": {
@@ -253,34 +218,27 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 16,
-            "start_value": 1333.06,
-            "start_as_of": "2026-12-24T21:26:42Z",
+            "n_quotes_in_window": 11,
+            "start_value": 1333.85,
+            "start_as_of": "2026-12-25T09:19:23Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 1333.85,
-            "end_as_of": "2026-12-25T09:19:23Z",
-            "span_minutes": 712.7,
-            "change_pct": 0.0593,
-            "sampled_high": 1338.21,
-            "sampled_low": 1332.47
+            "end_value": 1332.86,
+            "end_as_of": "2026-12-25T21:05:25Z",
+            "span_minutes": 706.0,
+            "change_pct": -0.0742,
+            "sampled_high": 1342.14,
+            "sampled_low": 1332.86
           }
         },
         "JPY=X": {
           "name": "USD/JPY",
           "group": "fx",
           "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 15,
-            "start_value": 161.921,
-            "start_as_of": "2026-12-24T21:27:01Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 161.8,
-            "end_as_of": "2026-12-25T08:19:42Z",
-            "span_minutes": 652.7,
-            "change_pct": -0.0747,
-            "sampled_high": 161.954,
-            "sampled_low": 161.75
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-25T08:19:42Z",
+            "last_value": 161.8
           }
         },
         "CNY=X": {
@@ -289,52 +247,38 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 15,
-            "start_value": 6.6693,
-            "start_as_of": "2026-12-24T18:48:40Z",
+            "n_quotes_in_window": 12,
+            "start_value": 6.6805,
+            "start_as_of": "2026-12-25T09:26:32Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 6.6805,
-            "end_as_of": "2026-12-25T09:26:32Z",
-            "span_minutes": 877.9,
-            "change_pct": 0.1679,
-            "sampled_high": 6.6857,
-            "sampled_low": 6.6693
+            "end_value": 6.6713,
+            "end_as_of": "2026-12-25T18:48:34Z",
+            "span_minutes": 562.0,
+            "change_pct": -0.1377,
+            "sampled_high": 6.6805,
+            "sampled_low": 6.6702
           }
         },
         "EURUSD=X": {
           "name": "EUR/USD",
           "group": "fx",
           "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 12,
-            "start_value": 1.0707,
-            "start_as_of": "2026-12-24T21:26:09Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 1.0716,
-            "end_as_of": "2026-12-25T07:49:10Z",
-            "span_minutes": 623.0,
-            "change_pct": 0.0841,
-            "sampled_high": 1.0716,
-            "sampled_low": 1.07
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-25T07:49:10Z",
+            "last_value": 1.0716
           }
         },
         "JPYKRW=X": {
           "name": "JPY/KRW",
           "group": "fx",
           "path": {
-            "path_available": true,
-            "reason": null,
-            "n_quotes_in_window": 15,
-            "start_value": 8.21,
-            "start_as_of": "2026-12-24T21:23:09Z",
-            "start_is_pre_window_baseline": true,
-            "end_value": 8.248,
-            "end_as_of": "2026-12-25T08:08:11Z",
-            "span_minutes": 645.0,
-            "change_pct": 0.4629,
-            "sampled_high": 8.248,
-            "sampled_low": 8.208
+            "path_available": false,
+            "reason": "no_new_recent_path_quotes",
+            "n_quotes_in_window": 0,
+            "last_as_of": "2026-12-25T08:08:11Z",
+            "last_value": 8.248
           }
         },
         "NQ=F": {
@@ -615,13 +559,13 @@
       }
     },
     {
-      "report": "morning",
-      "report_time_kst": "07:00",
-      "window_start": "2026-12-25T09:30:00Z",
-      "window_end": "2026-12-25T21:30:00Z",
+      "report": "evening",
+      "report_time_kst": "19:00",
+      "window_start": "2026-12-25T21:30:00Z",
+      "window_end": "2026-12-26T09:30:00Z",
       "cutoff_reached_at_collection": false,
-      "last_collection_before_cutoff": "20261225T210530Z-gh51847869766-1",
-      "last_collection_before_cutoff_gap_minutes": 24.5,
+      "last_collection_before_cutoff": "20261225T220527Z-gh51854838911-1",
+      "last_collection_before_cutoff_gap_minutes": 684.5,
       "note": "cutoff not yet reached; data ends at latest collection, no interpolation",
       "instruments": {
         "^KS11": {
@@ -828,16 +772,16 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 11,
-            "start_value": 1333.85,
-            "start_as_of": "2026-12-25T09:19:23Z",
+            "n_quotes_in_window": 1,
+            "start_value": 1332.86,
+            "start_as_of": "2026-12-25T21:05:25Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 1332.86,
-            "end_as_of": "2026-12-25T21:05:25Z",
-            "span_minutes": 706.0,
-            "change_pct": -0.0742,
-            "sampled_high": 1342.14,
-            "sampled_low": 1332.86
+            "end_value": 1332.78,
+            "end_as_of": "2026-12-25T21:55:45Z",
+            "span_minutes": 50.3,
+            "change_pct": -0.006,
+            "sampled_high": 1332.86,
+            "sampled_low": 1332.78
           }
         },
         "JPY=X": {
@@ -857,38 +801,52 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 12,
-            "start_value": 6.6805,
-            "start_as_of": "2026-12-25T09:26:32Z",
+            "n_quotes_in_window": 1,
+            "start_value": 6.6713,
+            "start_as_of": "2026-12-25T18:48:34Z",
             "start_is_pre_window_baseline": true,
             "end_value": 6.6713,
-            "end_as_of": "2026-12-25T18:48:34Z",
-            "span_minutes": 562.0,
-            "change_pct": -0.1377,
-            "sampled_high": 6.6805,
-            "sampled_low": 6.6702
+            "end_as_of": "2026-12-25T21:32:26Z",
+            "span_minutes": 163.9,
+            "change_pct": 0.0,
+            "sampled_high": 6.6713,
+            "sampled_low": 6.6713
           }
         },
         "EURUSD=X": {
           "name": "EUR/USD",
           "group": "fx",
           "path": {
-            "path_available": false,
-            "reason": "no_new_recent_path_quotes",
-            "n_quotes_in_window": 0,
-            "last_as_of": "2026-12-25T07:49:10Z",
-            "last_value": 1.0716
+            "path_available": true,
+            "reason": null,
+            "n_quotes_in_window": 1,
+            "start_value": 1.0716,
+            "start_as_of": "2026-12-25T07:49:10Z",
+            "start_is_pre_window_baseline": true,
+            "end_value": 1.0704,
+            "end_as_of": "2026-12-25T22:05:10Z",
+            "span_minutes": 856.0,
+            "change_pct": -0.112,
+            "sampled_high": 1.0716,
+            "sampled_low": 1.0704
           }
         },
         "JPYKRW=X": {
           "name": "JPY/KRW",
           "group": "fx",
           "path": {
-            "path_available": false,
-            "reason": "no_new_recent_path_quotes",
-            "n_quotes_in_window": 0,
-            "last_as_of": "2026-12-25T08:08:11Z",
-            "last_value": 8.248
+            "path_available": true,
+            "reason": null,
+            "n_quotes_in_window": 1,
+            "start_value": 8.248,
+            "start_as_of": "2026-12-25T08:08:11Z",
+            "start_is_pre_window_baseline": true,
+            "end_value": 8.21,
+            "end_as_of": "2026-12-25T22:03:10Z",
+            "span_minutes": 835.0,
+            "change_pct": -0.4607,
+            "sampled_high": 8.248,
+            "sampled_low": 8.21
           }
         },
         "NQ=F": {
