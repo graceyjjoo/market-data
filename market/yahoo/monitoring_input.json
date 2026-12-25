@@ -1,9 +1,9 @@
 {
   "schema_id": "market-yahoo-monitoring-v1",
-  "source_run_id": "20261225T140528Z-gh51796859659-1",
-  "reference_time": "2026-12-25T14:05:28Z",
-  "window_start": "2026-12-25T12:35:28Z",
-  "window_end": "2026-12-25T14:05:28Z",
+  "source_run_id": "20261225T150546Z-gh51804243993-1",
+  "reference_time": "2026-12-25T15:05:46Z",
+  "window_start": "2026-12-25T13:35:46Z",
+  "window_end": "2026-12-25T15:05:46Z",
   "window_basis": "source as_of (not capture time)",
   "rule": "path_available=false means no measurable path; do NOT read it as 0% change",
   "instruments": {
@@ -363,18 +363,11 @@
         "currency": "KRW"
       },
       "path": {
-        "path_available": true,
-        "reason": null,
-        "n_quotes_in_window": 2,
-        "start_value": 1342.14,
-        "start_as_of": "2026-12-25T13:10:01Z",
-        "start_is_pre_window_baseline": false,
-        "end_value": 1342.14,
-        "end_as_of": "2026-12-25T13:43:01Z",
-        "span_minutes": 33.0,
-        "change_pct": 0.0,
-        "sampled_high": 1342.14,
-        "sampled_low": 1342.14
+        "path_available": false,
+        "reason": "single_quote_only",
+        "n_quotes_in_window": 1,
+        "last_as_of": "2026-12-25T13:43:01Z",
+        "last_value": 1342.14
       }
     },
     "JPY=X": {
@@ -404,7 +397,7 @@
       "series_id": "YAHOO:chart:CNY=X:fx:CNY_per_USD:regularMarketPrice",
       "snapshot": {
         "value": 6.6703,
-        "as_of": "2026-12-25T14:04:21Z",
+        "as_of": "2026-12-25T15:04:35Z",
         "day_change_pct": 0.014994,
         "previous_close": 6.6693,
         "currency": "CNY"
@@ -413,15 +406,15 @@
         "path_available": true,
         "reason": null,
         "n_quotes_in_window": 3,
-        "start_value": 6.6702,
-        "start_as_of": "2026-12-25T13:04:33Z",
+        "start_value": 6.6703,
+        "start_as_of": "2026-12-25T13:36:40Z",
         "start_is_pre_window_baseline": false,
         "end_value": 6.6703,
-        "end_as_of": "2026-12-25T14:04:21Z",
-        "span_minutes": 59.8,
-        "change_pct": 0.0015,
+        "end_as_of": "2026-12-25T15:04:35Z",
+        "span_minutes": 87.9,
+        "change_pct": 0.0,
         "sampled_high": 6.6703,
-        "sampled_low": 6.6702
+        "sampled_low": 6.6703
       }
     },
     "EURUSD=X": {
