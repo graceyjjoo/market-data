@@ -1,7 +1,7 @@
 {
   "schema_id": "market-yahoo-reporting-v1",
-  "source_run_id": "20261228T100532Z-gh52272200139-1",
-  "reference_time": "2026-12-28T10:05:32Z",
+  "source_run_id": "20261228T110532Z-gh52281716434-1",
+  "reference_time": "2026-12-28T11:05:32Z",
   "window_basis": "source as_of; change = last quote <= window_end vs last quote <= window_start (baseline, up to 4 days back)",
   "windows": [
     {
@@ -697,8 +697,8 @@
       "window_start": "2026-12-28T09:30:00Z",
       "window_end": "2026-12-28T21:30:00Z",
       "cutoff_reached_at_collection": false,
-      "last_collection_before_cutoff": "20261228T100532Z-gh52272200139-1",
-      "last_collection_before_cutoff_gap_minutes": 684.5,
+      "last_collection_before_cutoff": "20261228T110532Z-gh52281716434-1",
+      "last_collection_before_cutoff_gap_minutes": 624.5,
       "note": "cutoff not yet reached; data ends at latest collection, no interpolation",
       "instruments": {
         "^KS11": {
@@ -903,22 +903,36 @@
           "name": "USD/KRW",
           "group": "fx",
           "path": {
-            "path_available": false,
-            "reason": "no_new_recent_path_quotes",
-            "n_quotes_in_window": 0,
-            "last_as_of": "2026-12-28T09:05:33Z",
-            "last_value": 1340.35
+            "path_available": true,
+            "reason": null,
+            "n_quotes_in_window": 1,
+            "start_value": 1340.35,
+            "start_as_of": "2026-12-28T09:05:33Z",
+            "start_is_pre_window_baseline": true,
+            "end_value": 1340.02,
+            "end_as_of": "2026-12-28T10:05:44Z",
+            "span_minutes": 60.2,
+            "change_pct": -0.0246,
+            "sampled_high": 1340.35,
+            "sampled_low": 1340.02
           }
         },
         "JPY=X": {
           "name": "USD/JPY",
           "group": "fx",
           "path": {
-            "path_available": false,
-            "reason": "no_new_recent_path_quotes",
-            "n_quotes_in_window": 0,
-            "last_as_of": "2026-12-28T09:05:39Z",
-            "last_value": 162.815
+            "path_available": true,
+            "reason": null,
+            "n_quotes_in_window": 1,
+            "start_value": 162.815,
+            "start_as_of": "2026-12-28T09:05:39Z",
+            "start_is_pre_window_baseline": true,
+            "end_value": 162.867,
+            "end_as_of": "2026-12-28T10:05:42Z",
+            "span_minutes": 60.0,
+            "change_pct": 0.0319,
+            "sampled_high": 162.867,
+            "sampled_low": 162.815
           }
         },
         "CNY=X": {
@@ -927,38 +941,52 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 1,
+            "n_quotes_in_window": 2,
             "start_value": 6.682,
             "start_as_of": "2026-12-28T09:05:33Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 6.6826,
-            "end_as_of": "2026-12-28T10:05:19Z",
-            "span_minutes": 59.8,
-            "change_pct": 0.009,
+            "end_value": 6.6718,
+            "end_as_of": "2026-12-28T11:04:22Z",
+            "span_minutes": 118.8,
+            "change_pct": -0.1526,
             "sampled_high": 6.6826,
-            "sampled_low": 6.682
+            "sampled_low": 6.6718
           }
         },
         "EURUSD=X": {
           "name": "EUR/USD",
           "group": "fx",
           "path": {
-            "path_available": false,
-            "reason": "no_new_recent_path_quotes",
-            "n_quotes_in_window": 0,
-            "last_as_of": "2026-12-28T09:04:44Z",
-            "last_value": 1.0679
+            "path_available": true,
+            "reason": null,
+            "n_quotes_in_window": 1,
+            "start_value": 1.0679,
+            "start_as_of": "2026-12-28T09:04:44Z",
+            "start_is_pre_window_baseline": true,
+            "end_value": 1.0686,
+            "end_as_of": "2026-12-28T10:05:46Z",
+            "span_minutes": 61.0,
+            "change_pct": 0.0655,
+            "sampled_high": 1.0686,
+            "sampled_low": 1.0679
           }
         },
         "JPYKRW=X": {
           "name": "JPY/KRW",
           "group": "fx",
           "path": {
-            "path_available": false,
-            "reason": "no_new_recent_path_quotes",
-            "n_quotes_in_window": 0,
-            "last_as_of": "2026-12-28T09:05:44Z",
-            "last_value": 8.21
+            "path_available": true,
+            "reason": null,
+            "n_quotes_in_window": 1,
+            "start_value": 8.21,
+            "start_as_of": "2026-12-28T09:05:44Z",
+            "start_is_pre_window_baseline": true,
+            "end_value": 8.205,
+            "end_as_of": "2026-12-28T10:05:46Z",
+            "span_minutes": 60.0,
+            "change_pct": -0.0609,
+            "sampled_high": 8.21,
+            "sampled_low": 8.205
           }
         },
         "NQ=F": {
@@ -967,14 +995,14 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 1,
+            "n_quotes_in_window": 2,
             "start_value": 28007.0,
             "start_as_of": "2026-12-28T08:55:44Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 27985.75,
-            "end_as_of": "2026-12-28T09:55:46Z",
-            "span_minutes": 60.0,
-            "change_pct": -0.0759,
+            "end_value": 27994.25,
+            "end_as_of": "2026-12-28T10:55:51Z",
+            "span_minutes": 120.1,
+            "change_pct": -0.0455,
             "sampled_high": 28007.0,
             "sampled_low": 27985.75
           }
@@ -985,14 +1013,14 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 1,
+            "n_quotes_in_window": 2,
             "start_value": 7460.5,
             "start_as_of": "2026-12-28T08:55:46Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 7456.25,
-            "end_as_of": "2026-12-28T09:55:46Z",
-            "span_minutes": 60.0,
-            "change_pct": -0.057,
+            "end_value": 7456.75,
+            "end_as_of": "2026-12-28T10:55:51Z",
+            "span_minutes": 120.1,
+            "change_pct": -0.0503,
             "sampled_high": 7460.5,
             "sampled_low": 7456.25
           }
@@ -1003,16 +1031,16 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 1,
+            "n_quotes_in_window": 2,
             "start_value": 81.04,
             "start_as_of": "2026-12-28T08:55:46Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 81.19,
-            "end_as_of": "2026-12-28T09:55:47Z",
-            "span_minutes": 60.0,
-            "change_pct": 0.1851,
+            "end_value": 81.01,
+            "end_as_of": "2026-12-28T10:55:45Z",
+            "span_minutes": 120.0,
+            "change_pct": -0.037,
             "sampled_high": 81.19,
-            "sampled_low": 81.04
+            "sampled_low": 81.01
           }
         },
         "GC=F": {
@@ -1021,16 +1049,16 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 1,
+            "n_quotes_in_window": 2,
             "start_value": 3615.4,
             "start_as_of": "2026-12-28T08:55:44Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 3617.2,
-            "end_as_of": "2026-12-28T09:55:29Z",
-            "span_minutes": 59.8,
-            "change_pct": 0.0498,
+            "end_value": 3612.7,
+            "end_as_of": "2026-12-28T10:55:55Z",
+            "span_minutes": 120.2,
+            "change_pct": -0.0747,
             "sampled_high": 3617.2,
-            "sampled_low": 3615.4
+            "sampled_low": 3612.7
           }
         },
         "HG=F": {
@@ -1039,14 +1067,14 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 1,
+            "n_quotes_in_window": 2,
             "start_value": 5.4755,
             "start_as_of": "2026-12-28T08:55:41Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 5.48,
-            "end_as_of": "2026-12-28T09:55:45Z",
-            "span_minutes": 60.1,
-            "change_pct": 0.0822,
+            "end_value": 5.476,
+            "end_as_of": "2026-12-28T10:55:57Z",
+            "span_minutes": 120.3,
+            "change_pct": 0.0091,
             "sampled_high": 5.48,
             "sampled_low": 5.4755
           }
@@ -1057,16 +1085,16 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 1,
+            "n_quotes_in_window": 2,
             "start_value": 2.904,
             "start_as_of": "2026-12-28T08:55:38Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 2.908,
-            "end_as_of": "2026-12-28T09:54:59Z",
-            "span_minutes": 59.4,
-            "change_pct": 0.1377,
+            "end_value": 2.892,
+            "end_as_of": "2026-12-28T10:55:56Z",
+            "span_minutes": 120.3,
+            "change_pct": -0.4132,
             "sampled_high": 2.908,
-            "sampled_low": 2.904
+            "sampled_low": 2.892
           }
         },
         "^VIX": {
@@ -1075,14 +1103,14 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 1,
+            "n_quotes_in_window": 2,
             "start_value": 17.03,
             "start_as_of": "2026-12-28T08:50:46Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 17.17,
-            "end_as_of": "2026-12-28T09:50:46Z",
-            "span_minutes": 60.0,
-            "change_pct": 0.8221,
+            "end_value": 17.13,
+            "end_as_of": "2026-12-28T10:50:46Z",
+            "span_minutes": 120.0,
+            "change_pct": 0.5872,
             "sampled_high": 17.17,
             "sampled_low": 17.03
           }
