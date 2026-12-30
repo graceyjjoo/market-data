@@ -1,7 +1,7 @@
 {
   "schema_id": "market-yahoo-reporting-v1",
-  "source_run_id": "20261230T220244Z-gh52848997389-1",
-  "reference_time": "2026-12-30T22:02:44Z",
+  "source_run_id": "20261230T220523Z-gh52849428124-1",
+  "reference_time": "2026-12-30T22:05:23Z",
   "window_basis": "source as_of; change = last quote <= window_end vs last quote <= window_start (baseline, up to 4 days back)",
   "windows": [
     {
@@ -837,8 +837,8 @@
       "window_start": "2026-12-30T21:30:00Z",
       "window_end": "2026-12-31T09:30:00Z",
       "cutoff_reached_at_collection": false,
-      "last_collection_before_cutoff": "20261230T220244Z-gh52848997389-1",
-      "last_collection_before_cutoff_gap_minutes": 687.3,
+      "last_collection_before_cutoff": "20261230T220523Z-gh52849428124-1",
+      "last_collection_before_cutoff_gap_minutes": 684.6,
       "note": "cutoff not yet reached; data ends at latest collection, no interpolation",
       "instruments": {
         "^KS11": {
@@ -885,22 +885,36 @@
           "name": "Nasdaq 100",
           "group": "us_index",
           "path": {
-            "path_available": false,
-            "reason": "no_new_recent_path_quotes",
-            "n_quotes_in_window": 0,
-            "last_as_of": "2026-12-30T21:05:32Z",
-            "last_value": 27555.184
+            "path_available": true,
+            "reason": null,
+            "n_quotes_in_window": 2,
+            "start_value": 27555.184,
+            "start_as_of": "2026-12-30T21:05:32Z",
+            "start_is_pre_window_baseline": true,
+            "end_value": 27555.184,
+            "end_as_of": "2026-12-30T22:05:23Z",
+            "span_minutes": 59.9,
+            "change_pct": 0.0,
+            "sampled_high": 27555.184,
+            "sampled_low": 27555.184
           }
         },
         "^SOX": {
           "name": "PHLX Semiconductor Index",
           "group": "us_index",
           "path": {
-            "path_available": false,
-            "reason": "no_new_recent_path_quotes",
-            "n_quotes_in_window": 0,
-            "last_as_of": "2026-12-30T21:05:33Z",
-            "last_value": 9491.351
+            "path_available": true,
+            "reason": null,
+            "n_quotes_in_window": 1,
+            "start_value": 9491.351,
+            "start_as_of": "2026-12-30T21:05:33Z",
+            "start_is_pre_window_baseline": true,
+            "end_value": 9491.351,
+            "end_as_of": "2026-12-30T22:02:45Z",
+            "span_minutes": 57.2,
+            "change_pct": 0.0,
+            "sampled_high": 9491.351,
+            "sampled_low": 9491.351
           }
         },
         "^RUT": {
@@ -925,11 +939,18 @@
           "name": "Nasdaq Composite",
           "group": "us_index",
           "path": {
-            "path_available": false,
-            "reason": "no_new_recent_path_quotes",
-            "n_quotes_in_window": 0,
-            "last_as_of": "2026-12-30T21:05:32Z",
-            "last_value": 24729.818
+            "path_available": true,
+            "reason": null,
+            "n_quotes_in_window": 1,
+            "start_value": 24729.818,
+            "start_as_of": "2026-12-30T21:05:32Z",
+            "start_is_pre_window_baseline": true,
+            "end_value": 24729.818,
+            "end_as_of": "2026-12-30T22:02:48Z",
+            "span_minutes": 57.3,
+            "change_pct": 0.0,
+            "sampled_high": 24729.818,
+            "sampled_low": 24729.818
           }
         },
         "^N225": {
@@ -1057,11 +1078,18 @@
           "name": "USD/KRW",
           "group": "fx",
           "path": {
-            "path_available": false,
-            "reason": "no_new_recent_path_quotes",
-            "n_quotes_in_window": 0,
-            "last_as_of": "2026-12-30T21:05:40Z",
-            "last_value": 1335.14
+            "path_available": true,
+            "reason": null,
+            "n_quotes_in_window": 1,
+            "start_value": 1335.14,
+            "start_as_of": "2026-12-30T21:05:40Z",
+            "start_is_pre_window_baseline": true,
+            "end_value": 1335.24,
+            "end_as_of": "2026-12-30T22:02:54Z",
+            "span_minutes": 57.2,
+            "change_pct": 0.0075,
+            "sampled_high": 1335.24,
+            "sampled_low": 1335.14
           }
         },
         "JPY=X": {
@@ -1106,15 +1134,15 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 1,
+            "n_quotes_in_window": 2,
             "start_value": 1.0601,
             "start_as_of": "2026-12-30T21:05:43Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 1.0595,
-            "end_as_of": "2026-12-30T22:02:44Z",
-            "span_minutes": 57.0,
-            "change_pct": -0.0566,
-            "sampled_high": 1.0601,
+            "end_value": 1.0604,
+            "end_as_of": "2026-12-30T22:04:45Z",
+            "span_minutes": 59.0,
+            "change_pct": 0.0283,
+            "sampled_high": 1.0604,
             "sampled_low": 1.0595
           }
         },
