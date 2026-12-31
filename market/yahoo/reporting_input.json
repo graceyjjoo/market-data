@@ -1,7 +1,7 @@
 {
   "schema_id": "market-yahoo-reporting-v1",
-  "source_run_id": "20261231T010526Z-gh52875721434-1",
-  "reference_time": "2026-12-31T01:05:26Z",
+  "source_run_id": "20261231T020527Z-gh52883549396-1",
+  "reference_time": "2026-12-31T02:05:27Z",
   "window_basis": "source as_of; change = last quote <= window_end vs last quote <= window_start (baseline, up to 4 days back)",
   "windows": [
     {
@@ -837,8 +837,8 @@
       "window_start": "2026-12-30T21:30:00Z",
       "window_end": "2026-12-31T09:30:00Z",
       "cutoff_reached_at_collection": false,
-      "last_collection_before_cutoff": "20261231T010526Z-gh52875721434-1",
-      "last_collection_before_cutoff_gap_minutes": 504.6,
+      "last_collection_before_cutoff": "20261231T020527Z-gh52883549396-1",
+      "last_collection_before_cutoff_gap_minutes": 444.6,
       "note": "cutoff not yet reached; data ends at latest collection, no interpolation",
       "instruments": {
         "^KS11": {
@@ -968,55 +968,90 @@
           "name": "Hang Seng",
           "group": "asia",
           "path": {
-            "path_available": false,
-            "reason": "no_new_recent_path_quotes",
-            "n_quotes_in_window": 0,
-            "last_as_of": "2026-12-30T08:09:10Z",
-            "last_value": 22723.81
+            "path_available": true,
+            "reason": null,
+            "n_quotes_in_window": 1,
+            "start_value": 22723.81,
+            "start_as_of": "2026-12-30T08:09:10Z",
+            "start_is_pre_window_baseline": true,
+            "end_value": 22618.44,
+            "end_as_of": "2026-12-31T01:50:32Z",
+            "span_minutes": 1061.4,
+            "change_pct": -0.4637,
+            "sampled_high": 22723.81,
+            "sampled_low": 22618.44
           }
         },
         "HSTECH.HK": {
           "name": "Hang Seng TECH",
           "group": "asia",
           "path": {
-            "path_available": false,
-            "reason": "no_new_recent_path_quotes",
-            "n_quotes_in_window": 0,
-            "last_as_of": "2026-12-30T08:09:10Z",
-            "last_value": 3525.4
+            "path_available": true,
+            "reason": null,
+            "n_quotes_in_window": 1,
+            "start_value": 3525.4,
+            "start_as_of": "2026-12-30T08:09:10Z",
+            "start_is_pre_window_baseline": true,
+            "end_value": 3514.72,
+            "end_as_of": "2026-12-31T01:50:34Z",
+            "span_minutes": 1061.4,
+            "change_pct": -0.3029,
+            "sampled_high": 3525.4,
+            "sampled_low": 3514.72
           }
         },
         "000300.SS": {
           "name": "CSI 300",
           "group": "asia",
           "path": {
-            "path_available": false,
-            "reason": "no_new_recent_path_quotes",
-            "n_quotes_in_window": 0,
-            "last_as_of": "2026-12-30T07:00:29Z",
-            "last_value": 3950.52
+            "path_available": true,
+            "reason": null,
+            "n_quotes_in_window": 1,
+            "start_value": 3950.52,
+            "start_as_of": "2026-12-30T07:00:29Z",
+            "start_is_pre_window_baseline": true,
+            "end_value": 3950.137,
+            "end_as_of": "2026-12-31T01:50:35Z",
+            "span_minutes": 1130.1,
+            "change_pct": -0.0097,
+            "sampled_high": 3950.52,
+            "sampled_low": 3950.137
           }
         },
         "000001.SS": {
           "name": "Shanghai Composite",
           "group": "asia",
           "path": {
-            "path_available": false,
-            "reason": "no_new_recent_path_quotes",
-            "n_quotes_in_window": 0,
-            "last_as_of": "2026-12-30T07:00:29Z",
-            "last_value": 3583.569
+            "path_available": true,
+            "reason": null,
+            "n_quotes_in_window": 1,
+            "start_value": 3583.569,
+            "start_as_of": "2026-12-30T07:00:29Z",
+            "start_is_pre_window_baseline": true,
+            "end_value": 3580.7573,
+            "end_as_of": "2026-12-31T01:50:35Z",
+            "span_minutes": 1130.1,
+            "change_pct": -0.0785,
+            "sampled_high": 3583.569,
+            "sampled_low": 3580.7573
           }
         },
         "399001.SZ": {
           "name": "Shenzhen Component",
           "group": "asia",
           "path": {
-            "path_available": false,
-            "reason": "no_new_recent_path_quotes",
-            "n_quotes_in_window": 0,
-            "last_as_of": "2026-12-30T08:29:10Z",
-            "last_value": 10324.182
+            "path_available": true,
+            "reason": null,
+            "n_quotes_in_window": 1,
+            "start_value": 10324.182,
+            "start_as_of": "2026-12-30T08:29:10Z",
+            "start_is_pre_window_baseline": true,
+            "end_value": 10366.588,
+            "end_as_of": "2026-12-31T01:50:37Z",
+            "span_minutes": 1041.5,
+            "change_pct": 0.4107,
+            "sampled_high": 10366.588,
+            "sampled_low": 10324.182
           }
         },
         "1306.T": {
@@ -1080,16 +1115,16 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 5,
+            "n_quotes_in_window": 6,
             "start_value": 1335.14,
             "start_as_of": "2026-12-30T21:05:40Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 1332.99,
-            "end_as_of": "2026-12-31T00:05:38Z",
-            "span_minutes": 180.0,
-            "change_pct": -0.161,
+            "end_value": 1332.58,
+            "end_as_of": "2026-12-31T01:05:40Z",
+            "span_minutes": 240.0,
+            "change_pct": -0.1917,
             "sampled_high": 1335.24,
-            "sampled_low": 1332.99
+            "sampled_low": 1332.58
           }
         },
         "JPY=X": {
@@ -1098,14 +1133,14 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 5,
+            "n_quotes_in_window": 6,
             "start_value": 162.377,
             "start_as_of": "2026-12-30T21:05:47Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 162.403,
-            "end_as_of": "2026-12-31T00:05:43Z",
-            "span_minutes": 179.9,
-            "change_pct": 0.016,
+            "end_value": 162.337,
+            "end_as_of": "2026-12-31T01:05:43Z",
+            "span_minutes": 239.9,
+            "change_pct": -0.0246,
             "sampled_high": 162.44,
             "sampled_low": 162.274
           }
@@ -1134,13 +1169,13 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 5,
+            "n_quotes_in_window": 6,
             "start_value": 1.0601,
             "start_as_of": "2026-12-30T21:05:43Z",
             "start_is_pre_window_baseline": true,
             "end_value": 1.06,
-            "end_as_of": "2026-12-31T00:05:42Z",
-            "span_minutes": 180.0,
+            "end_as_of": "2026-12-31T01:05:43Z",
+            "span_minutes": 240.0,
             "change_pct": -0.0094,
             "sampled_high": 1.0604,
             "sampled_low": 1.0595
@@ -1152,14 +1187,14 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 4,
+            "n_quotes_in_window": 5,
             "start_value": 8.2,
             "start_as_of": "2026-12-30T21:05:43Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 8.185,
-            "end_as_of": "2026-12-31T00:05:42Z",
-            "span_minutes": 180.0,
-            "change_pct": -0.1829,
+            "end_value": 8.187,
+            "end_as_of": "2026-12-31T01:05:43Z",
+            "span_minutes": 240.0,
+            "change_pct": -0.1585,
             "sampled_high": 8.2,
             "sampled_low": 8.185
           }
@@ -1170,15 +1205,15 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 3,
+            "n_quotes_in_window": 4,
             "start_value": 27793.0,
             "start_as_of": "2026-12-30T21:04:59Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 27793.75,
-            "end_as_of": "2026-12-31T00:04:59Z",
-            "span_minutes": 180.0,
-            "change_pct": 0.0027,
-            "sampled_high": 27807.25,
+            "end_value": 27825.5,
+            "end_as_of": "2026-12-31T01:04:52Z",
+            "span_minutes": 239.9,
+            "change_pct": 0.1169,
+            "sampled_high": 27825.5,
             "sampled_low": 27793.0
           }
         },
@@ -1188,14 +1223,14 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 3,
+            "n_quotes_in_window": 4,
             "start_value": 7388.25,
             "start_as_of": "2026-12-30T21:04:59Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 7383.75,
-            "end_as_of": "2026-12-31T00:04:55Z",
-            "span_minutes": 179.9,
-            "change_pct": -0.0609,
+            "end_value": 7386.5,
+            "end_as_of": "2026-12-31T01:04:55Z",
+            "span_minutes": 239.9,
+            "change_pct": -0.0237,
             "sampled_high": 7388.25,
             "sampled_low": 7383.75
           }
@@ -1206,15 +1241,15 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 3,
+            "n_quotes_in_window": 4,
             "start_value": 77.07,
             "start_as_of": "2026-12-30T21:04:38Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 77.24,
-            "end_as_of": "2026-12-31T00:04:57Z",
-            "span_minutes": 180.3,
-            "change_pct": 0.2206,
-            "sampled_high": 77.43,
+            "end_value": 77.74,
+            "end_as_of": "2026-12-31T01:04:56Z",
+            "span_minutes": 240.3,
+            "change_pct": 0.8693,
+            "sampled_high": 77.74,
             "sampled_low": 77.07
           }
         },
@@ -1224,16 +1259,16 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 3,
+            "n_quotes_in_window": 4,
             "start_value": 3532.4,
             "start_as_of": "2026-12-30T21:04:58Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 3530.1,
-            "end_as_of": "2026-12-31T00:04:59Z",
-            "span_minutes": 180.0,
-            "change_pct": -0.0651,
+            "end_value": 3521.6,
+            "end_as_of": "2026-12-31T01:04:57Z",
+            "span_minutes": 240.0,
+            "change_pct": -0.3057,
             "sampled_high": 3537.0,
-            "sampled_low": 3530.1
+            "sampled_low": 3521.6
           }
         },
         "HG=F": {
@@ -1242,14 +1277,14 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 3,
+            "n_quotes_in_window": 4,
             "start_value": 5.482,
             "start_as_of": "2026-12-30T21:04:22Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 5.506,
-            "end_as_of": "2026-12-31T00:04:22Z",
-            "span_minutes": 180.0,
-            "change_pct": 0.4378,
+            "end_value": 5.488,
+            "end_as_of": "2026-12-31T01:04:42Z",
+            "span_minutes": 240.3,
+            "change_pct": 0.1094,
             "sampled_high": 5.51,
             "sampled_low": 5.482
           }
@@ -1260,15 +1295,15 @@
           "path": {
             "path_available": true,
             "reason": null,
-            "n_quotes_in_window": 3,
+            "n_quotes_in_window": 4,
             "start_value": 2.762,
             "start_as_of": "2026-12-30T21:04:56Z",
             "start_is_pre_window_baseline": true,
-            "end_value": 2.765,
-            "end_as_of": "2026-12-31T00:04:48Z",
-            "span_minutes": 179.9,
-            "change_pct": 0.1086,
-            "sampled_high": 2.765,
+            "end_value": 2.779,
+            "end_as_of": "2026-12-31T01:04:55Z",
+            "span_minutes": 240.0,
+            "change_pct": 0.6155,
+            "sampled_high": 2.779,
             "sampled_low": 2.762
           }
         },
